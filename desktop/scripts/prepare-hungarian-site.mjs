@@ -103,12 +103,23 @@ function transformPage(html, translate, slugs) {
   return output;
 }
 
+const KEEP_LANGUAGES = new Set(['en', 'hu']);
+
 export async function prepareHungarianSite() {
   const huDir = join(desktop, 'locales', 'hu');
   const htmlMap = JSON.parse(await readFile(join(huDir, 'html.json'), 'utf8'));
   const translate = makeTranslator(htmlMap);
+  const localeRoot = join(site, 'locales');
+  const languageDirs = (await readdir(localeRoot, { withFileTypes: true })).filter((entry) => entry.isDirectory()).map((entry) => entry.name);
+  const prunedLanguages = languageDirs.filter((code) => !KEEP_LANGUAGES.has(code));
   const files = (await readdir(site)).filter((name) => name.endsWith('.html')).sort();
   const slugs = new Set(files.map((name) => name.slice(0, -5)));
+  for (const name of files) {
+    const path = join(site, name);
+    const html = await readFile(path, 'utf8');
+    const rewritten = html.replace(/data-languages="[^"]*"/g, 'data-languages="hu"');
+    if (rewritten !== html) await writeFile(path, rewritten);
+  }
   const outDir = join(site, 'hu');
   await rm(outDir, { recursive: true, force: true });
   await mkdir(outDir, { recursive: true });
@@ -124,7 +135,15 @@ export async function prepareHungarianSite() {
     await cp(join(huDir, name), join(localeDir, name));
   }
   await cp(join(huDir, 'hungarian-navigation.js'), join(site, 'assets', 'hu-navigation.js'));
-  return { pages: files.length, localeFiles: 3, navigation: true };
+  for (const code of prunedLanguages) {
+    await rm(join(localeRoot, code), { recursive: true, force: true });
+  }
+  for (const code of languageDirs) {
+    if (code !== 'en' && !KEEP_LANGUAGES.has(code)) {
+      await rm(join(site, code), { recursive: true, force: true });
+    }
+  }
+  return { pages: files.length, localeFiles: 3, navigation: true, languages: [...KEEP_LANGUAGES], prunedLanguages };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
