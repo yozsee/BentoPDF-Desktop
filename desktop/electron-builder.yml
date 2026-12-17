@@ -27,6 +27,8 @@ extraResources:
 extraFiles:
   - from: scripts/fix-permissions.cmd
     to: Jogosultsag-beallitas.cmd
+  - from: scripts/start-from-share.cmd
+    to: Indito.cmd
 artifactName: '${productName}-${version}-${os}-${arch}.${ext}'
 mac:
   identity: '-'
