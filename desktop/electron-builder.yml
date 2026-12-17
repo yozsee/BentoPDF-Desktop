@@ -20,14 +20,15 @@ extraResources:
     filter: ['**/*']
   - from: ../LICENSE
     to: licenses/BentoPDF-AGPL-3.0.txt
-  - from: ../README.upstream.md
-    to: licenses/README.upstream.md
   - from: ../README.md
     to: licenses/README.desktop.md
   - from: upstream.lock.json
     to: licenses/upstream.lock.json
   - from: fonts.lock.json
     to: licenses/fonts.lock.json
+extraFiles:
+  - from: scripts/fix-permissions.cmd
+    to: Jogosultsag-beallitas.cmd
 artifactName: '${productName}-${version}-${os}-${arch}.${ext}'
 mac:
   identity: '-'

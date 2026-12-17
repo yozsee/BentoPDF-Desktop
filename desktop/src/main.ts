@@ -1,11 +1,21 @@
 import { app, BrowserWindow, dialog, Menu, session, shell } from 'electron';
-import { mkdirSync } from 'node:fs';
+import { mkdirSync, realpathSync } from 'node:fs';
 import { access, readFile, writeFile } from 'node:fs/promises';
 import { basename, join, resolve } from 'node:path';
 import type { Server } from 'node:http';
 import { isExternalUrl, isInternalUrl, PREFERRED_PORT } from './protocol';
 import { parseSecurityHeaders } from './security';
 import { startSiteServer } from './server';
+
+function runsFromNetwork(): boolean {
+  if (process.platform !== 'win32') return false;
+  try { return realpathSync.native(process.execPath).startsWith('\\\\'); } catch { return false; }
+}
+
+if (runsFromNetwork() && !process.argv.includes('--no-sandbox') && !app.commandLine.hasSwitch('no-sandbox')) {
+  app.relaunch({ args: [...process.argv.slice(1), '--no-sandbox'] });
+  app.exit(0);
+}
 
 app.setName('BentoPDF Desktop');
 const profile = app.commandLine.getSwitchValue('user-data-dir');

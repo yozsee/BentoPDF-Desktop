@@ -66,5 +66,6 @@ bentopdf-pymupdf-wasm/
 /desktop/site/
 /desktop/.cache/
 /desktop/release/
+/desktop/release-new/
 /desktop/artifacts/
 /desktop/test-results/
