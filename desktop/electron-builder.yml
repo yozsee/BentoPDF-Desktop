@@ -4,6 +4,9 @@ copyright: Copyright © BentoPDF contributors and desktop wrapper contributors
 asar: true
 compression: maximum
 npmRebuild: false
+electronLanguages:
+  - en
+  - hu
 directories:
   output: release
   buildResources: build
