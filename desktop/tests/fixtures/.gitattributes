@@ -1,0 +1,6 @@
+# PDF xref offsets and signed bytes must survive Windows autocrlf unchanged.
+*.pdf binary
+*.png binary
+*.docx binary
+*.xlsx binary
+*.pptx binary

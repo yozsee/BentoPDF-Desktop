@@ -1,0 +1,16 @@
+{
+  "cjk-embedded.pdf": "c924363b0e9131a4a71b27cdb6facfcd4d4de2b65fe5c36aa96c0279fddb5eff",
+  "cjk-unembedded.pdf": "3bd34fce62a7367b23dbdc1e895aa08ba69c5c1962bb461adf36f21cf904d52a",
+  "compression.pdf": "f48895265b734cdc85e94d5422da17ec37e2e7056085c5431e41df6012f70df0",
+  "form.pdf": "3fafd8837b1173d59cbad964a06d32afe438df479d5cff062423a8148aae0446",
+  "office.docx": "bf7ca46dfebed5cac2d3d5afcbee177c4b846c5d049486c4a9c195728f4508ea",
+  "office.pptx": "7e9bb88fed9ed4e3077c9f4fa48149f50bc2738878aa9f72b91f26091932367e",
+  "office.xlsx": "caa4df8b02f9475961c48af158b6025154b3848e94814874c476ff7d845d7931",
+  "scan-chinese.pdf": "fa2778c6d1adbc892b84825fe2de64c71b26cbbbf82c1db476491ea38259b0fc",
+  "scan-chinese.png": "c18e2cae2b6efb464940fb900396f91b0bc295130a74fb7985ef28e6158178ed",
+  "scan-english.pdf": "d30c9ca9d46397ccf1b5fa364278752ff38753cf5463499fc744197267a5cd31",
+  "scan-english.png": "696366950f17dc9b299a1be6a32b05a6956dc35d76f8bc86c906410a3f1f9ca1",
+  "text.pdf": "5101b44660c9999b1abd4d329eab2866f1c255e447c791a4668fcc33150f8155",
+  "scan-hungarian.png": "4efb8f55cb38ea38de616d8e5aac32e3916b523a8d9988b093fe86f59dcc90a8",
+  "scan-hungarian.pdf": "d1467c4e5b223e8b7fcd2f9a36ff590098ed402756da452df65f2142a0de80f2"
+}

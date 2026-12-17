@@ -1,0 +1,1327 @@
+{
+  "categories": {
+    "favorites": "Kedvencek",
+    "popularTools": "Népszerű eszközök",
+    "editAnnotate": "Szerkesztés és megjegyzések",
+    "convertToPdf": "Konvertálás PDF-be",
+    "convertFromPdf": "Konvertálás PDF-ből",
+    "organizeManage": "Rendszerezés és kezelés",
+    "optimizeRepair": "Optimalizálás és javítás",
+    "securePdf": "Biztonságos PDF",
+    "input": "Bemenet",
+    "output": "Kimenet"
+  },
+  "favorites": {
+    "add": "Hozzáadás a kedvencekhez",
+    "remove": "Eltávolítás a kedvencek közül",
+    "hintLabel": "Tipp",
+    "hint": "Tartsa lenyomva egy eszközt, hogy hozzáadja a kedvenceihez.",
+    "hideHint": "Tipp elrejtése"
+  },
+  "convertToPdf": "Konvertálás PDF-be",
+  "pdfMultiTool": {
+    "name": "PDF többfunkciós eszköz",
+    "subtitle": "Egyesítés, felosztás, rendezés, törlés, elforgatás, üres oldalak hozzáadása, kibontás és másolás egy egységes felületen."
+  },
+  "mergePdf": {
+    "name": "PDF egyesítése",
+    "subtitle": "Egyesítsen több PDF-t egy fájlba. Megőrzi a könyvjelzőket.",
+    "retainPageLabels": "Tartsa meg minden fájl eredeti oldalcímkéit",
+    "retainPageLabelsHint": "Ki (alapértelmezett): az egyesített PDF természetes oldalszámozást használ 1–N között. Be: minden fájl eredeti oldalcímkéi megmaradnak (duplikált címkék keletkezhetnek).",
+    "removeDuplicateFonts": "Az ismétlődő betűtípusok eltávolítása",
+    "alert": {
+      "thumbnailError": "Nem sikerült megjeleníteni az oldal miniatűröket",
+      "noSelection": "Nincsenek kiválasztott egyesítendő fájlok vagy oldalak.",
+      "mergeSuccess": "A PDF-ek egyesítése sikeresen megtörtént!",
+      "mergeFailed": "Nem sikerült egyesíteni a PDF-eket.",
+      "mergeError": "Nem sikerült egyesíteni a PDF-eket. Kérjük, ellenőrizze, hogy minden fájl érvényes-e, és nincs-e jelszóval védett.",
+      "workerError": "Váratlan hiba történt az egyesítő munkásban.",
+      "loadError": "Nem sikerült betölteni egy vagy több PDF-fájlt"
+    },
+    "loader": {
+      "renderingPreviews": "Oldal előnézeteinek megjelenítése...",
+      "merging": "PDF-ek egyesítése...",
+      "loadingDocuments": "PDF dokumentumok betöltése..."
+    }
+  },
+  "splitPdf": {
+    "name": "PDF felosztása",
+    "subtitle": "Kivonat egy sor oldalt új PDF-be."
+  },
+  "compressPdf": {
+    "name": "PDF tömörítése",
+    "subtitle": "Csökkentse a PDF fájl méretét."
+  },
+  "pdfEditor": {
+    "name": "PDF-szerkesztő",
+    "subtitle": "Jegyzetek, kiemelések, szerkesztés, megjegyzések, alakzatok/képek hozzáadása, PDF-fájlok keresése és megtekintése."
+  },
+  "editPdfText": {
+    "name": "PDF szöveg szerkesztése",
+    "subtitle": "Kattintson bármelyik bekezdésre, és szerkessze a helyére élő áttördeléssel, betűtípusokkal és stílussal.",
+    "saved": "PDF sikeresen mentve! ({{size}} KB)",
+    "failedToLoad": "Nem sikerült betölteni a PDF szövegszerkesztőt.",
+    "loadingFonts": "Betűtípusok betöltése...",
+    "fontsUnavailable": "Egyes karakterekhez szükséges betűtípust nem sikerült letölteni. Ellenőrizze a kapcsolatot, és próbálja újra, különben ezek a karakterek nem jelennek meg megfelelően a mentett PDF-fájlban.",
+    "howToUpload": "PDF feltöltése",
+    "howToClick": "Kattintson egy bekezdésre",
+    "howToRestyle": "Restyle Bármit",
+    "relatedPdfEditor": "Megjegyzések és jelölések a PDF-fájlokhoz",
+    "relatedSignPdf": "Rajzoljon, gépeljen vagy töltsön fel egy aláírást",
+    "relatedWatermark": "Bélyegző szöveg vagy képek",
+    "relatedStamps": "Helyezzen bélyegzőket az oldalakra",
+    "relatedCompress": "Csökkentse a fájl méretét",
+    "relatedOrganizeName": "PDF rendezése",
+    "relatedOrganize": "Oldalak átrendezése és kezelése",
+    "open": "Megnyitás",
+    "export": "Exportálás",
+    "filterAll": "Minden",
+    "filterText": "Szöveg",
+    "filterImages": "Képek",
+    "filterShapes": "Alakzatok",
+    "addText": "Szöveg hozzáadása",
+    "langAuto": "Automatikus",
+    "change": "Változás",
+    "ignore": "Figyelmen kívül hagyni",
+    "next": "Következő",
+    "replace": "Csere",
+    "replaceAll": "Összes cseréje",
+    "emptyState": "Nyissa meg a PDF-fájlt a szöveg, a képek és az alakzatok szerkesztéséhez.",
+    "choosePdf": "Válassz PDF-et…",
+    "font": "Betűtípus",
+    "systemFonts": "Rendszer betűtípusok",
+    "color": "Szín",
+    "alignment": "Igazítás",
+    "style": "Stílus",
+    "lists": "Listák",
+    "outline": "Körvonal",
+    "spacing": "Térköz",
+    "direction": "Irány",
+    "dirAuto": "Automatikus",
+    "pathStroke": "Útvonás",
+    "tipBackToUpload": "Vissza a feltöltéshez",
+    "tipOpenAnotherPdf": "Nyisson meg egy másik PDF-et",
+    "tipExportS": "Exportálás (⌘S)",
+    "tipUndoZ": "Visszavonás (⌘Z)",
+    "tipRedoZ": "Újra (⇧⌘Z)",
+    "tipFileDetails": "Fájl részletei",
+    "tipEditExistingContent": "Meglévő tartalom szerkesztése",
+    "tipWhatTheEditToolTouchesNarrowTheScopeOnBus": "Amit a Szerkesztő eszköz érint. Szűkítse a hatókört a forgalmas oldalakon.",
+    "tipClickThePageToAddATextBox": "Kattintson az oldalra egy szövegmező hozzáadásához",
+    "tipSpellCheckLanguage": "Helyesírás-ellenőrző nyelv",
+    "tipFindAndReplace": "Keresés és csere",
+    "tipAddAnImage": "Kép hozzáadása",
+    "tipCopyThisPageSTextInReadingOrder": "Másolja ki az oldal szövegét olvasási sorrendben",
+    "tipCheckTheSpellingOfThisPage": "Ellenőrizze ennek az oldalnak a helyesírását",
+    "tipShowOrHideTheFormatPanel": "A formátumpanel megjelenítése vagy elrejtése",
+    "phReplaceWith": "Cserélje ki",
+    "tipAddToYourDictionary": "Add hozzá a szótáradhoz",
+    "tipClose": "Bezárás",
+    "phFind": "Keresés",
+    "tipPreviousMatch": "Előző találat",
+    "tipNextMatch": "Következő találat",
+    "tipRotateLeft90": "Forgatás balra 90°-kal",
+    "tipRotateRight90": "Forgatás jobbra 90°-kal",
+    "tipFlipHorizontal": "Vízszintes megfordítás",
+    "tipFlipVertical": "Függőleges fordítás",
+    "tipReplaceThisImageKeepingItsPlacement": "Cserélje ki ezt a képet, megtartva a helyét",
+    "tipAlternateTextForAccessibilityTaggedPdfs": "Alternatív szöveg a kisegítő lehetőségekhez (címkézett PDF-ek)",
+    "tipBringToFront": "Vigye előtérbe",
+    "tipSendToBack": "Küldje vissza",
+    "tipDuplicate": "Másolat",
+    "tipDelete": "Törlés",
+    "tipAlignLeftEdges": "Igazítsa a bal széleket",
+    "tipAlignHorizontalCenters": "Igazítsa a vízszintes középpontokat",
+    "tipAlignRightEdges": "Igazítsa a jobb széleket",
+    "tipAlignTops": "Igazítsa a felsőket",
+    "tipAlignVerticalCenters": "Igazítsa a függőleges középpontokat",
+    "tipAlignBottoms": "Igazítsa az alsó részeket",
+    "tipDistributeHorizontally": "Vízszintesen elosztani",
+    "tipDistributeVertically": "Függőlegesen elosztani",
+    "tipFontSize": "Betűméret",
+    "tipListFontsInstalledOnThisDeviceChromium": "Az eszközre telepített betűtípusok listázása (Chromium)",
+    "tipCustomTextColor": "Egyedi szövegszín",
+    "tipAlignLeft": "Balra igazítás",
+    "tipAlignCenter": "Középre igazítás",
+    "tipAlignRight": "Igazítsa jobbra",
+    "tipJustify": "Sorkizárt",
+    "tipBold": "Félkövér",
+    "tipItalic": "Dőlt",
+    "tipUnderline": "Aláhúzás",
+    "tipStrikethrough": "Áthúzott",
+    "tipSuperscript": "Felső index",
+    "tipSubscript": "Előjegyzés",
+    "tipToggleBulletedItem": "Felsorolásjeles elem váltása",
+    "tipToggleNumberedItem": "Számozott elem váltása",
+    "tipNumberedListMarkerStyle": "Számozott listás jelölőstílus",
+    "tipDecreaseListIndentTab": "Lista behúzásának csökkentése (⇧Tab)",
+    "tipIncreaseListIndentTab": "Lista behúzásának növelése (Tab)",
+    "tipTextOutlineColor": "Szöveg körvonalának színe",
+    "tipOutlineWidth0None": "Körvonal szélessége (0 = nincs)",
+    "tipFromContent": "A tartalomból",
+    "tipLeftToRight": "Balról jobbra",
+    "tipRightToLeft": "Jobbról balra",
+    "tipStrokeColor": "A körvonal színe",
+    "tipStrokeWidth": "Körvonalvastagság",
+    "tipZoomPresets": "Nagyítási előbeállítások",
+    "tipZoomOut": "Kicsinyítés",
+    "tipZoomIn": "Nagyítás",
+    "tipFitPage": "Oldalhoz igazítás",
+    "tipPreviousPage": "Előző oldal",
+    "tipTypeAPageNumberAndPressEnter": "Írjon be egy oldalszámot, és nyomja meg az Enter billentyűt",
+    "tipNextPage": "Következő oldal",
+    "tipDocumentProperties": "Dokumentum tulajdonságai",
+    "tipHideBar": "Sáv elrejtése",
+    "tipShowBar": "Sáv megjelenítése"
+  },
+  "jpgToPdf": {
+    "name": "JPG-ből PDF-be",
+    "subtitle": "Hozzon létre PDF-fájlt JPG, JPEG és JPEG2000 (JP2/JPX) képekből."
+  },
+  "signPdf": {
+    "name": "PDF aláírása",
+    "subtitle": "Rajzolja le, írja be vagy töltse fel aláírását."
+  },
+  "cropPdf": {
+    "name": "PDF vágása",
+    "subtitle": "Vágja le a PDF-fájl minden oldalának margóját."
+  },
+  "extractPages": {
+    "name": "Oldalak kibontása",
+    "subtitle": "Mentse el a kiválasztott oldalakat új fájlként."
+  },
+  "duplicateOrganize": {
+    "name": "Másolás és rendezés",
+    "subtitle": "Oldalak másolása, átrendezése és törlése.",
+    "saveChanges": "Módosítások mentése"
+  },
+  "deletePages": {
+    "name": "Oldalak törlése",
+    "subtitle": "Távolítson el bizonyos oldalakat a dokumentumból."
+  },
+  "editBookmarks": {
+    "name": "Könyvjelzők szerkesztése",
+    "subtitle": "PDF könyvjelzők hozzáadása, szerkesztése, importálása, törlése és kibontása.",
+    "autoExtractExisting": "A meglévő könyvjelzők automatikus kibontása",
+    "importSectionTitle": "Vagy Importáljon könyvjelzőket",
+    "csvFormat": "CSV formátum: cím, oldal, szint",
+    "jsonFormat": "JSON formátum",
+    "uploadCsvAction": "Kattintson a CSV feltöltéséhez",
+    "uploadJsonAction": "Kattintson a JSON feltöltéséhez",
+    "orDragHere": "vagy húzza ide"
+  },
+  "tableOfContents": {
+    "name": "Tartalomjegyzék",
+    "subtitle": "Tartalomjegyzék oldal létrehozása PDF könyvjelzőkből.",
+    "titleLabel": "TOC cím",
+    "fontSize": "Betűméret",
+    "fontFamily": "Betűcsalád",
+    "addBookmark": "Könyvjelző hozzáadása a TOC oldalhoz",
+    "generateButton": "Tartalomjegyzék létrehozása",
+    "selectPdfFirst": "Kérjük, először válasszon egy PDF-fájlt.",
+    "statusReadingFileMainThread": "Fájl olvasása (főszál)...",
+    "statusGenerating": "Tartalomjegyzék generálása...",
+    "errorReadingFileWithMessage": "Hiba a fájl olvasásakor: {{message}}",
+    "successGeneratedDownloadStarted": "A tartalomjegyzék sikeresen generálva! A letöltés elindult.",
+    "workerErrorWithMessage": "Hiba: {{message}}",
+    "workerErrorOccurred": "Munkáshiba történt. A részletekért ellenőrizze a konzolt."
+  },
+  "pageNumbers": {
+    "name": "Oldalszámok",
+    "subtitle": "Szúrjon be oldalszámokat a dokumentumba."
+  },
+  "addPageLabels": {
+    "name": "Oldalcímkék hozzáadása",
+    "subtitle": "Alkalmazzon PDF-oldalcímkéket római számokkal, előtagokkal és egyéni kezdetekkel.",
+    "uploadHint": "PDF fájl",
+    "howLabelsWorkTitle": "Hogyan működnek a címkék",
+    "howLabelsWorkStep1": "Hagyja üresen az Oldaltartomány mezőt az összes oldal címkézéséhez.",
+    "howLabelsWorkStep2": "Használjon olyan stílusokat, mint a római számok az elülső számokhoz és a decimális számozás a fő szövegrészhez.",
+    "howLabelsWorkStep3": "Használja a 0 kezdőértéket tartalmazó előtagot olyan címkék létrehozásához, mint például A-0, A-1, A-2.",
+    "howLabelsWorkStep4": "Engedélyezze a haladást, ha egy szabály diszjunkt tartományt használ, például 1-9, 30-40 vagy páratlan.",
+    "labelRulesTitle": "Címkeszabályok",
+    "addRule": "Szabály hozzáadása",
+    "removeExistingLabels": "A szabályok alkalmazása előtt távolítsa el a meglévő oldalcímkéket",
+    "cpdfNote": "Ez az eszköz a CoherentPDF-et használja a böngészőjében. Ha a CoherentPDF nincs konfigurálva, a rendszer felkéri, hogy állítsa be a WASM beállításokban.",
+    "processButton": "Oldalcímkék hozzáadása",
+    "howItWorksUploadTitle": "Fájl feltöltése",
+    "howItWorksUploadDescription": "Válassza ki az átcímkézni kívánt PDF-fájlt.",
+    "howItWorksDefineTitle": "Határozza meg a szabályokat",
+    "howItWorksDefineDescription": "Állítson be egy vagy több oldalcímkeszabályt oldaltartományokkal, stílusokkal, előtagokkal és kezdőértékekkel.",
+    "howItWorksDownloadTitle": "Letöltés",
+    "howItWorksDownloadDescription": "Mentse el a frissített PDF-fájlt az új oldalcímkékkel.",
+    "relatedToolsTitle": "Kapcsolódó PDF-eszközök",
+    "faqWhatIsQuestion": "Mi az az oldalcímke?",
+    "faqWhatIsAnswer": "Az oldalcímke a PDF-olvasók által a miniatűrökben, az oldalnavigációban és a nyomtatási párbeszédpanelekben megjelenített számozás. Magára az oldalra nem nyomtat új szöveget.",
+    "faqMixQuestion": "Keverhetem a római és a normál számokat?",
+    "faqMixAnswer": "Igen. Adjon hozzá több szabályt, például 1-től 4-ig kisbetűs-román és 5-20-ig decimális arab betűkkel.",
+    "faqPrivacyQuestion": "A fájljaim privátak maradnak?",
+    "faqPrivacyAnswer": "Igen. A feldolgozás a böngészőjében történik a CoherentPDF WASM használatával. A PDF nem hagyja el az eszközt.",
+    "invalidFileTitle": "Érvénytelen fájl",
+    "invalidFileMessage": "Kérjük, töltsön fel egy érvényes PDF-fájlt.",
+    "loadingPdf": "PDF betöltése...",
+    "protectedPdfTitle": "Védett PDF",
+    "protectedPdfMessage": "Ez a PDF jelszóval védett. Kérjük, először használja az Engedélyek visszafejtése vagy módosítása eszközt.",
+    "loadErrorMessage": "Nem sikerült betölteni a PDF fájlt. A fájl érvénytelen, sérült vagy jelszóval védett.",
+    "fileMeta": "{{size}} • {{count}} oldal",
+    "ruleTitle": "Címkeszabály {{number}}",
+    "pageRangeLabel": "Oldaltartomány",
+    "pageRangePlaceholder": "Minden oldal, vagy pl. 1-4, 7, páratlan",
+    "labelStyleLabel": "Címke stílus",
+    "labelPrefixLabel": "Címke előtag",
+    "labelPrefixPlaceholder": "Opcionális előtag, pl. A-",
+    "startValueLabel": "Kezdő érték",
+    "continueNumbering": "Folytassa a számozást a diszjunkt tartományok között",
+    "examplesNote": "Példák: 1-4 római front anyag esetén, 15-20 A- előtaggal és 0 kezdőértékkel, vagy páratlan, ha a haladás engedélyezve van.",
+    "uploadFirstMessage": "Kérjük, először töltsön fel egy PDF-fájlt.",
+    "applyingLabels": "Oldalcímkék alkalmazása...",
+    "invalidRangeMessage": "A {{number}} szabály érvénytelen oldaltartományt tartalmaz: {{range}}",
+    "allPages": "minden oldal",
+    "emptyOutputMessage": "A CoherentPDF üres fájlt hozott létre.",
+    "successMessage": "Az oldalcímkék sikeresen hozzáadva!",
+    "processErrorMessage": "Nem sikerült oldalcímkéket hozzáadni.",
+    "styleOptions": {
+      "DecimalArabic": "Tizedes arab",
+      "LowercaseRoman": "Kisbetűs római",
+      "UppercaseRoman": "Nagybetűs római",
+      "LowercaseLetters": "Kisbetűk",
+      "UppercaseLetters": "Nagybetűk",
+      "NoLabelPrefixOnly": "Csak címke előtag nélkül"
+    }
+  },
+  "batesNumbering": {
+    "name": "Bates számozás",
+    "subtitle": "Adjon hozzá Bates-számokat egy vagy több PDF-fájlhoz."
+  },
+  "addWatermark": {
+    "name": "Vízjel hozzáadása",
+    "subtitle": "Bélyegezzen szöveget vagy képet PDF-oldalaira.",
+    "applyToAllPages": "Alkalmazni minden oldalra"
+  },
+  "headerFooter": {
+    "name": "Fejléc és lábléc",
+    "subtitle": "Szöveg hozzáadása az oldalak tetejéhez és aljához."
+  },
+  "invertColors": {
+    "name": "Színek megfordítása",
+    "subtitle": "Hozzon létre egy „sötét módú” verziót a PDF-fájlból."
+  },
+  "scannerEffect": {
+    "name": "Szkenner effektus",
+    "subtitle": "Tegye PDF-jét úgy, mint egy beolvasott dokumentumot.",
+    "scanSettings": "Szkennelési beállítások",
+    "colorspace": "Színtér",
+    "gray": "Szürke",
+    "border": "Határ",
+    "rotate": "Forog",
+    "rotateVariance": "Variancia forgatása",
+    "brightness": "Fényesség",
+    "contrast": "Kontraszt",
+    "blur": "Elhomályosít",
+    "noise": "Zaj",
+    "yellowish": "Sárgás",
+    "resolution": "Felbontás",
+    "processButton": "Szkenner effektus alkalmazása"
+  },
+  "adjustColors": {
+    "name": "Állítsa be a színeket",
+    "subtitle": "Finomítsa a fényerőt, kontrasztot, telítettséget és egyebeket a PDF-ben.",
+    "colorSettings": "Színbeállítások",
+    "brightness": "Fényesség",
+    "contrast": "Kontraszt",
+    "saturation": "Telítettség",
+    "hueShift": "Színárnyalat eltolása",
+    "temperature": "Hőmérséklet",
+    "tint": "Színez",
+    "gamma": "Gamma",
+    "sepia": "Szépia",
+    "processButton": "Alkalmazza a színbeállításokat"
+  },
+  "backgroundColor": {
+    "name": "Háttérszín",
+    "subtitle": "Módosítsa a PDF háttérszínét."
+  },
+  "changeTextColor": {
+    "name": "Szöveg színének módosítása",
+    "subtitle": "Módosítsa a szöveg színét a PDF-ben."
+  },
+  "addStamps": {
+    "name": "Bélyegek hozzáadása",
+    "subtitle": "A megjegyzés eszköztár segítségével képbélyegzőket ad hozzá a PDF-hez.",
+    "usernameLabel": "Felhasználónév bélyegzése",
+    "usernamePlaceholder": "Írja be a nevét (bélyegek esetén)",
+    "usernameHint": "Ez a név fog megjelenni az Ön által létrehozott bélyegzőkön.",
+    "saveButton": "Bélyegzett PDF mentése"
+  },
+  "removeAnnotations": {
+    "name": "Megjegyzések eltávolítása",
+    "subtitle": "Törölje le a megjegyzéseket, kiemeléseket és linkeket."
+  },
+  "pdfFormFiller": {
+    "name": "PDF űrlapkitöltő",
+    "subtitle": "Töltse ki az űrlapokat közvetlenül a böngészőben. Támogatja az XFA űrlapokat is.",
+    "uploadHint": "Töltsön fel egy PDF-fájlt űrlapmezőkkel. Töltse ki őket közvetlenül az alábbi megjelenítőben, majd kattintson a gombra a kitöltött űrlap mentéséhez és letöltéséhez. Támogatja az XFA űrlapokat is.",
+    "xfaNoteTitle": "Megjegyzés az XFA űrlapokhoz:",
+    "xfaNoteDescription": "Az XFA (XML Forms Architecture) egy örökölt formátum, amelyet csak bizonyos PDF-megtekintők támogatnak, például a BentoPDF és a Firefox. Ha egy XFA PDF-fájlt más szoftverben nyit meg, és üres oldalakat lát, vagy nincsenek űrlapmezők, az azt jelenti, hogy a megjelenítő nem támogatja az XFA-t. Az XFA űrlapok megfelelő megtekintéséhez és kitöltéséhez használja a Firefox vagy a BentoPDF űrlapkitöltőjét."
+  },
+  "createPdfForm": {
+    "name": "PDF űrlap létrehozása",
+    "subtitle": "Hozzon létre kitölthető PDF-űrlapokat fogd és vidd szövegmezőkkel.",
+    "orSeparator": "VAGY",
+    "createBlankPdf": "Üres PDF létrehozása"
+  },
+  "removeBlankPages": {
+    "name": "Üres oldalak eltávolítása",
+    "subtitle": "Az üres oldalak automatikus felismerése és törlése.",
+    "sensitivityHint": "Magasabb = szigorúbb, csak tisztán üres oldalak. Alsó = bizonyos tartalmú oldalakat engedélyez."
+  },
+  "imageToPdf": {
+    "name": "Képek PDF-be",
+    "subtitle": "JPG, PNG, BMP, GIF, TIFF, PNM, PGM, PBM, PPM, PAM, JXR, JPX, JP2, PSD, SVG, HEIC, WebP konvertálása PDF-be."
+  },
+  "pngToPdf": {
+    "name": "PNG-ből PDF-be",
+    "subtitle": "Hozzon létre egy PDF-fájlt egy vagy több PNG-képből."
+  },
+  "webpToPdf": {
+    "name": "WebP-ből PDF-be",
+    "subtitle": "Hozzon létre egy PDF-fájlt egy vagy több WebP-képből."
+  },
+  "svgToPdf": {
+    "name": "SVG-ből PDF-be",
+    "subtitle": "Hozzon létre egy PDF-fájlt egy vagy több SVG-képből."
+  },
+  "bmpToPdf": {
+    "name": "BMP-ből PDF-be",
+    "subtitle": "Hozzon létre egy PDF-fájlt egy vagy több BMP-képből."
+  },
+  "heicToPdf": {
+    "name": "HEIC PDF-be",
+    "subtitle": "Hozzon létre egy PDF-fájlt egy vagy több HEIC-képből."
+  },
+  "tiffToPdf": {
+    "name": "TIFF-ből PDF-be",
+    "subtitle": "Hozzon létre egy PDF-fájlt egy vagy több TIFF-képből."
+  },
+  "textToPdf": {
+    "name": "Szöveg PDF-be",
+    "subtitle": "Egyszerű szöveges fájl konvertálása PDF-be.",
+    "uploadFiles": "Fájlok feltöltése",
+    "typeText": "Írja be a szöveget",
+    "acceptedFormats": "Szöveges fájlok (.txt)",
+    "fontFamily": "Betűcsalád",
+    "fontSize": "Betűméret",
+    "textColor": "Szöveg színe",
+    "pageSize": "Oldalméret",
+    "rtlAutoDetectNote": "A rendszer automatikusan felismeri az RTL nyelveket (arab, urdu, perzsa stb.), és beállítja a szöveg irányát.",
+    "createButton": "PDF létrehozása"
+  },
+  "jsonToPdf": {
+    "name": "JSON-ból PDF-be",
+    "subtitle": "Konvertálja a JSON fájlokat PDF formátumba.",
+    "noteLabel": "Jegyzet:",
+    "noteText": "Csak a PDF-JSON konvertáló eszközzel létrehozott JSON-fájlok támogatottak. Más eszközökből származó szabványos JSON-fájlok nem működnek.",
+    "acceptedFormats": "Több JSON fájl",
+    "status": {
+      "selectAtLeastOne": "Kérjük, válasszon legalább 1 JSON-fájlt",
+      "selectedReady": "{{count}} fájl(ok) kiválasztva. Átalakításra kész!",
+      "readingFiles": "Fájlok olvasása (főszál)...",
+      "converting": "JSON-fájlok konvertálása PDF-be...",
+      "readError": "Hiba a fájlok olvasásakor: {{message}}",
+      "creatingZip": "ZIP-fájl létrehozása...",
+      "success": "A JSON-fájlok PDF-be konvertálva sikeresen! A ZIP letöltés elindult.",
+      "zipError": "Hiba a ZIP létrehozásakor: {{message}}",
+      "workerError": "Munkavállalói hiba: {{message}}",
+      "getStarted": "A kezdéshez válassza ki a JSON-fájlokat"
+    }
+  },
+  "pdfToJpg": {
+    "name": "PDF-ből JPG-be",
+    "subtitle": "Alakítsa át az egyes PDF-oldalakat JPG-képpé.",
+    "imageQuality": "Képminőség",
+    "imageQualityExplanation": "Jobb minőség = nagyobb fájlméret",
+    "alert": {
+      "invalidFile": "Érvénytelen fájl",
+      "invalidFileExplanation": "Kérjük, töltsön fel egy PDF-fájlt.",
+      "noFile": "Nincs fájl",
+      "noFileExplanation": "Kérjük, először töltsön fel egy PDF-fájlt.",
+      "conversionSuccess": "Sikeresen konvertált a PDF JPG-be!",
+      "conversionError": "Nem sikerült konvertálni a PDF-et JPG-be. Lehet, hogy a fájl sérült."
+    },
+    "loader": {
+      "converting": "Konvertálás JPG formátumba..."
+    }
+  },
+  "pdfToPng": {
+    "name": "PDF-ből PNG-be",
+    "subtitle": "Alakítsa át az egyes PDF-oldalakat PNG-képpé.",
+    "imageScale": "Képskála",
+    "imageScaleExplanation": "Nagyobb méret = jobb minőség, de nagyobb fájlméret",
+    "alert": {
+      "invalidFile": "Érvénytelen fájl",
+      "invalidFileExplanation": "Kérjük, töltsön fel egy PDF-fájlt.",
+      "noFile": "Nincs fájl",
+      "noFileExplanation": "Kérjük, először töltsön fel egy PDF-fájlt.",
+      "conversionSuccess": "Sikeresen konvertált a PDF PNG formátumba!",
+      "conversionError": "Nem sikerült konvertálni a PDF-et PNG-be. Lehet, hogy a fájl sérült."
+    },
+    "loader": {
+      "converting": "Konvertálás PNG-re..."
+    }
+  },
+  "pdfToWebp": {
+    "name": "PDF a WebP-re",
+    "subtitle": "Alakítsa át az egyes PDF-oldalakat WebP-képpé.",
+    "imageQuality": "Képminőség",
+    "imageQualityExplanation": "Jobb minőség = nagyobb fájlméret",
+    "alert": {
+      "invalidFile": "Érvénytelen fájl",
+      "invalidFileExplanation": "Kérjük, töltsön fel egy PDF-fájlt.",
+      "noFile": "Nincs fájl",
+      "noFileExplanation": "Kérjük, először töltsön fel egy PDF-fájlt.",
+      "conversionSuccess": "Sikeresen konvertált a PDF WebPs-be!",
+      "conversionError": "Nem sikerült a PDF-et WebP-vé konvertálni. Lehet, hogy a fájl sérült."
+    },
+    "loader": {
+      "converting": "Konvertálás WebP-re..."
+    }
+  },
+  "pdfToBmp": {
+    "name": "PDF-ből BMP-be",
+    "subtitle": "Alakítsa át az egyes PDF-oldalakat BMP-képpé.",
+    "alert": {
+      "invalidFile": "Érvénytelen fájl",
+      "invalidFileExplanation": "Kérjük, töltsön fel egy PDF-fájlt.",
+      "noFile": "Nincs fájl",
+      "noFileExplanation": "Kérjük, először töltsön fel egy PDF-fájlt.",
+      "conversionSuccess": "Sikeresen konvertált a PDF BMP-be!",
+      "conversionError": "Nem sikerült konvertálni a PDF-et BMP-be. Lehet, hogy a fájl sérült."
+    },
+    "loader": {
+      "converting": "Konvertálás BMP-re..."
+    }
+  },
+  "pdfToTiff": {
+    "name": "PDF-ből TIFF-be",
+    "subtitle": "Alakítsa át az egyes PDF-oldalakat TIFF-képpé.",
+    "dpi": "DPI (felbontás)",
+    "dpiExplanation": "Magasabb DPI = jobb nyomtatási minőség, nagyobb fájlméret",
+    "compression": "Tömörítés",
+    "compressionExplanation": "Az LZW és a Deflate veszteségmentes. A CCITT Group 4 a legjobb a fekete-fehér szkennelt dokumentumokhoz.",
+    "colorMode": "Szín mód",
+    "multiPage": "Mentés többoldalas TIFF-ként (egy fájl)",
+    "loadingVips": "Képfeldolgozó betöltése...",
+    "converting": "Konvertálás TIFF formátumba...",
+    "alert": {
+      "invalidFile": "Érvénytelen fájl",
+      "invalidFileExplanation": "Kérjük, töltsön fel egy PDF-fájlt.",
+      "noFile": "Nincs fájl",
+      "noFileExplanation": "Kérjük, először töltsön fel egy PDF-fájlt.",
+      "conversionSuccess": "Sikeresen konvertált a PDF TIFF formátumba!",
+      "conversionError": "Nem sikerült konvertálni a PDF-et TIFF formátumba. Lehet, hogy a fájl sérült.",
+      "conversionOutOfMemory": "Konvertálás közben elfogyott a böngésző memóriája. Próbálkozzon alacsonyabb DPI-vel, vagy törölje a jelölést a többoldalas TIFF opcióból az oldalak egyenkénti konvertálásához."
+    }
+  },
+  "pdfToCbz": {
+    "name": "PDF a CBZ-hez",
+    "subtitle": "PDF konvertálása CBZ (képregényarchívum) fájllá a képregényolvasók számára.",
+    "imageFormat": "Képformátum",
+    "quality": "Képminőség",
+    "qualityExplanation": "Jobb minőség = nagyobb fájlméret",
+    "scale": "Skála",
+    "scaleExplanation": "Magasabb skála = jobb minőség a nagy felbontású képernyőkhöz",
+    "grayscale": "Átalakítás szürkeárnyalatossá",
+    "manga": "Manga mód (jobbról balra)",
+    "includeMetadata": "Tartalmazza a ComicInfo.xml metaadatokat",
+    "titleLabel": "Cím",
+    "seriesLabel": "Sorozat",
+    "authorLabel": "Szerzői)",
+    "numberLabel": "#",
+    "volumeLabel": "Köt.",
+    "publisherLabel": "Kiadó",
+    "tagsLabel": "Címkék / Műfaj",
+    "yearLabel": "Megjelenés éve",
+    "ratingLabel": "Értékelés (0-5)",
+    "converting": "Konvertálás CBZ-re...",
+    "alert": {
+      "invalidFile": "Érvénytelen fájl",
+      "invalidFileExplanation": "Kérjük, töltsön fel egy PDF-fájlt.",
+      "noFile": "Nincs fájl",
+      "noFileExplanation": "Kérjük, először töltsön fel egy PDF-fájlt.",
+      "conversionSuccess": "A PDF sikeresen konvertálva CBZ-be!",
+      "conversionError": "Nem sikerült konvertálni a PDF-et CBZ formátumba. Lehet, hogy a fájl sérült."
+    }
+  },
+  "pdfToGreyscale": {
+    "name": "PDF-ből szürkeárnyalatos",
+    "subtitle": "Konvertálja az összes színt fekete-fehérré."
+  },
+  "pdfToJson": {
+    "name": "PDF JSON-ba",
+    "subtitle": "PDF-fájlok konvertálása JSON formátumba.",
+    "convertButton": "Konvertálja JSON-ba",
+    "status": {
+      "selectAtLeastOne": "Kérjük, válasszon legalább 1 PDF-fájlt",
+      "selectedReady": "{{count}} fájl(ok) kiválasztva. Átalakításra kész!",
+      "checkingEncrypted": "Titkosított PDF-ek keresése...",
+      "readingFiles": "Fájlok olvasása (főszál)...",
+      "converting": "PDF-ek konvertálása JSON-ba...",
+      "readError": "Hiba a fájlok olvasásakor: {{message}}",
+      "creatingZip": "ZIP-fájl létrehozása...",
+      "success": "A PDF-fájlok sikeresen konvertálva JSON-ba! A ZIP letöltés elindult.",
+      "zipError": "Hiba a ZIP létrehozásakor: {{message}}",
+      "workerError": "Munkavállalói hiba: {{message}}",
+      "getStarted": "A kezdéshez válassza ki a PDF-fájlokat"
+    }
+  },
+  "ocrPdf": {
+    "name": "OCR PDF",
+    "subtitle": "Tegye kereshetővé és másolhatóvá a PDF-fájlt.",
+    "languagesInDocument": "Nyelvek a dokumentumban",
+    "searchLanguagesPlaceholder": "Nyelvek keresése...",
+    "selectedLabel": "Kiválasztott:",
+    "none": "Nincs",
+    "advancedSettingsSummary": "Speciális beállítások (a pontosság növelése érdekében ajánlott)",
+    "resolutionLabel": "Felbontás",
+    "resolutionStandard": "Normál (192 DPI)",
+    "resolutionHigh": "Magas (288 DPI)",
+    "resolutionUltra": "Ultra (384 DPI)",
+    "binarizeLabel": "Kép binarizálása (kontraszt növelése tiszta szkenneléshez)",
+    "embedFullFontsLabel": "Teljes betűtípusok beágyazása (nagyobb fájl, jobb kompatibilitás)",
+    "whitelistPresetLabel": "Előre beállított karakterek engedélyezési listája",
+    "whitelistNone": "Nincs (minden karakter)",
+    "whitelistAlphanumeric": "Alfanumerikus + alapvető írásjelek",
+    "whitelistNumbersCurrency": "Számok + valuta szimbólumok",
+    "whitelistLettersOnly": "Csak betűk (A-Z, a-z)",
+    "whitelistNumbersOnly": "Csak számok (0-9)",
+    "whitelistInvoice": "Számla/nyugta (számok, $, ., -, /)",
+    "whitelistForms": "Űrlapok (alfanumerikus + gyakori szimbólumok)",
+    "whitelistCustom": "Szokás...",
+    "whitelistHelp": "Csak ezeket a karaktereket ismeri fel a rendszer. Hagyja üresen az összes karaktert.",
+    "whitelistInputLabel": "Karakterek engedélyezési listája (opcionális)",
+    "whitelistInputPlaceholder": "pl. abcdefghijklmnopqrstuvwxyz0123456789$.,",
+    "startButton": "Indítsa el az OCR-t",
+    "progressInitializing": "Inicializálás...",
+    "resultsTitle": "OCR kész",
+    "resultsDescription": "A kereshető PDF készen áll. Az alábbi kivonatolt szöveget is másolhatja vagy letöltheti.",
+    "copyToClipboard": "Másolás a vágólapra",
+    "downloadTxt": "Letöltés .txt formátumban",
+    "downloadSearchablePdf": "Kereshető PDF letöltése",
+    "statusPrefix": "Állapot: {{status}}",
+    "availabilityInvalidConfig": "Ez a telepítés nem tesz elérhetővé egyetlen érvényes OCR-nyelvet sem. Építse újra úgy, hogy VITE_TESSERACT_AVAILABLE_LANGUAGES nyelven érvényes Tesseract kódra van állítva.",
+    "availabilityBundles": "Ez a telepítés a következőhöz köti az OCR-t: {{languages}}.",
+    "noLanguagesAvailable": "Ebben a telepítésben nem érhetők el OCR-nyelvek.",
+    "noLanguagesTitle": "Nincsenek kiválasztva nyelvek",
+    "noLanguagesMessage": "Kérjük, válasszon legalább egy nyelvet az OCR-hez.",
+    "noFileTitle": "Nincs fájl",
+    "noFileMessage": "Kérjük, először töltsön fel egy PDF-fájlt.",
+    "languageUnavailableTitle": "OCR nyelv nem érhető el",
+    "ocrErrorTitle": "OCR hiba",
+    "ocrErrorMessage": "Hiba történt az OCR folyamat során. Lehet, hogy a dolgozó nem tudott betölteni. Kérjük, próbálja újra.",
+    "howItWorksTitle": "Hogyan működik:",
+    "extractTextLabel": "Szöveg kivonat:",
+    "extractTextDescription": "A Tesseract OCR-t használja a beolvasott képek vagy PDF-fájlok szövegének felismerésére.",
+    "searchableOutputLabel": "Kereshető kimenet:",
+    "searchableOutputDescription": "Új PDF-fájlt hoz létre láthatatlan szövegréteggel, így a dokumentum teljes mértékben kereshetővé válik, miközben megőrzi az eredeti megjelenést.",
+    "characterFilteringLabel": "Karakterszűrés:",
+    "characterFilteringDescription": "Használjon engedélyezési listákat a nem kívánt karakterek kiszűrésére és bizonyos dokumentumtípusok (számlák, űrlapok stb.) pontosságának javítására.",
+    "multiLanguageSupportLabel": "Többnyelvű támogatás:",
+    "multiLanguageSupportDescription": "Válasszon több nyelvet a vegyes nyelvű tartalmat tartalmazó dokumentumokhoz."
+  },
+  "alternateMerge": {
+    "name": "Alternatív és vegyes oldalak",
+    "subtitle": "Egyesítse a PDF-fájlokat az egyes PDF-ek oldalainak váltogatásával. Megőrzi a könyvjelzőket.",
+    "retainPageLabels": "Tartsa meg minden fájl eredeti oldalcímkéit",
+    "retainPageLabelsHint": "Ki (alapértelmezett): az egyesített PDF természetes oldalszámozást használ 1–N között. Be: minden fájl eredeti oldalcímkéi megmaradnak (duplikált címkék keletkezhetnek)."
+  },
+  "duplexCollate": {
+    "name": "Duplex leválogatás",
+    "subtitle": "Rendezze át a két blokkként beolvasott PDF-dokumentumot (minden eleje, majd hátulja) a megfelelő elülső/hátsó sorrendbe.",
+    "totalPagesLabel": "Összes oldal:",
+    "splitAfterPageLabel": "Felosztás az oldal után",
+    "splitAfterPagePlaceholder": "például 50",
+    "backBlockOrderLabel": "Vissza blokk sorrend",
+    "backBlockReverseOption": "Hátsó blokk (általános a megfordított kötegeknél)",
+    "backBlockKeepOption": "Tartsa vissza a blokkot, ahogy van",
+    "autoSplitButton": "Felosztás automatikus felismerése (fél)",
+    "exportGroupedLabel": "Csoportosított fájlok exportálása az eredeti dokumentum hossza szerint",
+    "pagesPerDocumentLabel": "Oldalak eredeti dokumentumonként",
+    "groupedHelp": "Ha engedélyezve van, a kimenet egy ZIP-fájl, amely csoportosított dokumentumonként egy PDF-t tartalmaz.",
+    "collateButton": "PDF leválogatása",
+    "invalidFileTitle": "Érvénytelen fájl",
+    "invalidFileMessage": "Kérjük, válasszon egy PDF-fájlt.",
+    "loadingPdf": "PDF betöltése...",
+    "loadErrorMessage": "Nem sikerült betölteni a PDF fájlt.",
+    "fileMeta": "{{size}} - {{count}} oldalak",
+    "oddPageWarning": "Páratlan oldalszám ({{count}}). A kétoldalas beolvasásnak páros számú oldalt kell tartalmaznia; előfordulhat, hogy hiányzik vagy többletoldala van.",
+    "previewSummary": "Elülső blokk: {{frontCount}} oldal(ok), hátsó blokk: {{backCount}} oldal(ok). Kimenet: {{outputCount}} oldal(ok), elöl/hátul sorrendben.",
+    "previewMismatchWarning": "Az elülső és a hátsó blokkok hossza különbözik ({{frontCount}} elöl és {{backCount}} hátul). A hosszabb oldalon lévő {{extraCount}} extra oldal(ok) párosítás nélkül a végére lesznek hozzáfűzve.",
+    "missingFileTitle": "Hiányzó fájl",
+    "missingFileMessage": "Feldolgozás előtt töltsön fel egy legalább 2 oldalas PDF-et.",
+    "invalidSplitTitle": "Érvénytelen osztási pont",
+    "invalidSplitMessage": "A felosztási pontnak az 1. oldal és a {{maxSplit}} oldal között kell lennie.",
+    "unevenConfirmTitle": "Egyenetlen blokkok",
+    "unevenConfirmMessage": "Az elülső blokk {{frontCount}} oldala(i), a hátsó blokk pedig {{backCount}} oldal(ok).\nEz általában azt jelenti, hogy egy oldal kétszer lett beolvasva, vagy hiányzik.\n\nA {{extraCount}} nem párosított oldal(ak) a végére lesznek hozzáfűzve.\n\nAmúgy folytatni?",
+    "invalidGroupTitle": "Érvénytelen csoportméret",
+    "invalidGroupMessage": "Kérjük, adjon meg érvényes oldalszámot eredeti dokumentumonként.",
+    "collatingLoader": "Kétoldalas szkennelés leválogatása...",
+    "successMessage": "A leválogatott PDF sikeresen generálva.",
+    "successGroupedMessage": "Összeállítás kész. Létrehozva {{fileCount}} csoportos fájl(oka)t.",
+    "processErrorMessage": "Nem sikerült leválogatni a PDF-et.",
+    "howItWorksStep1Title": "Töltse fel a beolvasást",
+    "howItWorksStep1": "Dobja be az egyetlen PDF-fájlt, amely tartalmazza az összes elülső oldalt, majd az összes hátsó oldalt.",
+    "howItWorksStep2Title": "Állítsa be a felosztási pontot",
+    "howItWorksStep2": "Jelölje meg, hol ér véget az első blokk, majd válassza ki, hogy a hátsó blokkot kell-e tolatni.",
+    "howItWorksStep3Title": "Leválogatás és letöltés",
+    "howItWorksStep3": "Szerezzen be egy átlapolt PDF-fájlt vagy egy ZIP-fájlt külön fájllal eredeti dokumentumonként.",
+    "faqOddPagesQuestion": "Mi a teendő, ha a beolvasott oldalam páratlan számú oldalt tartalmaz?",
+    "faqOddPagesAnswer": "A kétoldalas beolvasásnak páros oldalszámmal kell rendelkeznie. Ha nem, egy oldal valószínűleg kétszer lett beolvasva, vagy kimaradt. Az eszköz figyelmezteti Önt a feldolgozás előtt, és a párosítatlan oldalak a végére kerülnek, így semmi sem vész el.",
+    "faqBackOrderQuestion": "Miért tartanám meg a hátsó blokkot úgy, ahogy van?",
+    "faqBackOrderAnswer": "Attól függ, hogy a verem hogyan lett betáplálva a második lépéshez. A teljes verem átfordítása fordított sorrendben eredményezi a hátsó oldalakat, ami az alapértelmezett. Ha a lapolvasója ugyanabban a sorrendben küldte vissza őket, mint az előlapokat, válassza úgy, hogy a blokkot a jelenlegi állapotában tartja."
+  },
+  "addAttachments": {
+    "name": "Mellékletek hozzáadása",
+    "subtitle": "Egy vagy több fájl beágyazása a PDF-be."
+  },
+  "extractAttachments": {
+    "name": "Kivonat mellékletek",
+    "subtitle": "Csomagolja ki az összes beágyazott fájlt a PDF(ek)ből ZIP formátumban."
+  },
+  "editAttachments": {
+    "name": "Mellékletek szerkesztése",
+    "subtitle": "A PDF-fájl mellékleteinek megtekintése vagy eltávolítása."
+  },
+  "dividePages": {
+    "name": "Oldalak felosztása",
+    "subtitle": "Ossza fel az oldalakat vízszintesen vagy függőlegesen."
+  },
+  "addBlankPage": {
+    "name": "Üres oldal hozzáadása",
+    "subtitle": "Szúrjon be egy üres oldalt bárhová a PDF-ben."
+  },
+  "reversePages": {
+    "name": "Fordított oldalak",
+    "subtitle": "Fordítsa meg a dokumentum összes oldalának sorrendjét."
+  },
+  "rotatePdf": {
+    "name": "PDF forgatása",
+    "subtitle": "Lapozzon 90 fokos lépésekben."
+  },
+  "rotateCustom": {
+    "name": "Forgatás egyéni fokozatok szerint",
+    "subtitle": "Forgassa el az oldalakat bármilyen egyéni szögben."
+  },
+  "nUpPdf": {
+    "name": "N-Up PDF",
+    "subtitle": "Rendezzen több oldalt egyetlen lapra."
+  },
+  "combineToSinglePage": {
+    "name": "Összevonás egyetlen oldalra",
+    "subtitle": "Fűzze össze az összes oldalt egyetlen folyamatos görgetésbe."
+  },
+  "viewMetadata": {
+    "name": "Metaadatok megtekintése",
+    "subtitle": "Vizsgálja meg a PDF rejtett tulajdonságait."
+  },
+  "editMetadata": {
+    "name": "Metaadatok szerkesztése",
+    "subtitle": "Módosítsa a szerzőt, a címet és az egyéb tulajdonságokat."
+  },
+  "pdfsToZip": {
+    "name": "PDF-ek ZIP-be",
+    "subtitle": "Csomagoljon több PDF fájlt egy ZIP archívumba."
+  },
+  "comparePdfs": {
+    "name": "PDF-ek összehasonlítása",
+    "subtitle": "Hasonlítson össze két PDF-t egymás mellett.",
+    "firstPdf": "Első PDF",
+    "secondPdf": "Második PDF",
+    "clickOrDrop": "Kattintson vagy ejtse le",
+    "page": "Oldal",
+    "overlay": "Fedvény",
+    "sideBySide": "Egymás mellett",
+    "flicker": "Vibrálás",
+    "syncScroll": "Szinkron görgetés",
+    "export": "Exportálás",
+    "exportAsPdf": "Exportálás PDF-ként",
+    "splitView": "Osztott nézet",
+    "alternating": "Váltakozó",
+    "leftDocument": "Bal oldali dokumentum",
+    "rightDocument": "Helyes dokumentum",
+    "original": "Eredeti",
+    "modified": "Módosított",
+    "searchChanges": "Keresési változások...",
+    "deleted": "Törölve",
+    "added": "Hozzáadva",
+    "prevPage": "Előző oldal",
+    "nextPage": "Következő oldal",
+    "prevChange": "Előző változás",
+    "nextChange": "Következő változtatás",
+    "uploadTwoPdfs": "A különbségek megtekintéséhez töltsön fel két PDF-fájlt.",
+    "noDifferences": "Ezen az oldalon nincs eltérés.",
+    "noMatchingChanges": "Egyetlen módosítás sem felel meg az aktuális szűrőnek.",
+    "pageNotExist": "A {{page}} oldal nem létezik ebben a PDF-ben.",
+    "noPairedPage": "Ezen az oldalon nincs párosított oldal.",
+    "buildingModel": "Oldalpárosítási modell készítése...",
+    "indexingPdf": "A PDF {{num}} oldalának {{total}} {{page}} oldalának indexelése...",
+    "loadingComparison": "{{total}} {{current}} összehasonlítása betöltése...",
+    "runningOcr": "OCR futtatása a {{page}} oldalon...",
+    "preparingExport": "PDF exportálás előkészítése...",
+    "renderingPage": "{{total}}/{{current}} oldal megjelenítése...",
+    "exportError": "Exportálási hiba",
+    "exportFailed": "Nem sikerült exportálni az összehasonlító PDF-et.",
+    "loadingFile": "{{name}} betöltése...",
+    "invalidFile": "Érvénytelen fájl",
+    "invalidFileMsg": "Kérjük, válasszon érvényes PDF-fájlt.",
+    "loadError": "Nem sikerült betölteni a PDF-et. Lehet, hogy sérült vagy jelszóval védett."
+  },
+  "posterizePdf": {
+    "name": "PDF poszterezése",
+    "subtitle": "Egy nagy oldal felosztása több kisebb oldalra."
+  },
+  "fixPageSize": {
+    "name": "Oldalméret javítása",
+    "subtitle": "Szabványosítsa az összes oldalt egységes méretre."
+  },
+  "linearizePdf": {
+    "name": "PDF linearizálása",
+    "subtitle": "A PDF optimalizálása a gyors webes megtekintéshez."
+  },
+  "pageDimensions": {
+    "name": "Oldal méretei",
+    "subtitle": "Elemezze az oldal méretét, tájolását és mértékegységeit."
+  },
+  "removeRestrictions": {
+    "name": "Távolítsa el a korlátozásokat",
+    "subtitle": "Távolítsa el a digitálisan aláírt PDF-fájlokhoz kapcsolódó jelszavas védelmet és biztonsági korlátozásokat."
+  },
+  "repairPdf": {
+    "name": "PDF javítása",
+    "subtitle": "Adatok helyreállítása sérült vagy sérült PDF-fájlokból."
+  },
+  "encryptPdf": {
+    "name": "PDF titkosítása",
+    "subtitle": "A PDF zárolása jelszó hozzáadásával."
+  },
+  "sanitizePdf": {
+    "name": "PDF fertőtlenítése",
+    "subtitle": "Távolítsa el a metaadatokat, a megjegyzéseket, a szkripteket és egyebeket."
+  },
+  "decryptPdf": {
+    "name": "PDF visszafejtése",
+    "subtitle": "Oldja fel a PDF zárolását a jelszavas védelem eltávolításával."
+  },
+  "flattenPdf": {
+    "name": "PDF lapítása",
+    "subtitle": "Tegye nem szerkeszthetővé az űrlapmezőket és a megjegyzéseket."
+  },
+  "removeMetadata": {
+    "name": "Távolítsa el a metaadatokat",
+    "subtitle": "Távolítsa el a rejtett adatokat a PDF-ből."
+  },
+  "changePermissions": {
+    "name": "Engedélyek módosítása",
+    "subtitle": "Felhasználói engedélyek beállítása vagy módosítása PDF-fájlban."
+  },
+  "odtToPdf": {
+    "name": "ODT PDF-be",
+    "subtitle": "Az OpenDocument szövegfájlok konvertálása PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "ODT fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "csvToPdf": {
+    "name": "CSV-ből PDF-be",
+    "subtitle": "Konvertálja a CSV-táblázatokat PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "CSV fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "rtfToPdf": {
+    "name": "RTF-ből PDF-be",
+    "subtitle": "A Rich Text formátumú dokumentumok konvertálása PDF-be. Több fájlt támogat.",
+    "acceptedFormats": "RTF fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "wordToPdf": {
+    "name": "Word PDF-be",
+    "subtitle": "A Word dokumentumok (DOCX, DOC, ODT, RTF) konvertálása PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "DOCX, DOC, ODT, RTF fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "excelToPdf": {
+    "name": "Excelből PDF-be",
+    "subtitle": "Az Excel-táblázatok (XLSX, XLS, ODS, CSV) konvertálása PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "XLSX, XLS, ODS, CSV fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "powerpointToPdf": {
+    "name": "PowerPoint PDF-be",
+    "subtitle": "Konvertálja a PowerPoint prezentációkat (PPTX, PPT, ODP) PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "PPTX, PPT, ODP fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "markdownToPdf": {
+    "name": "Leértékelés PDF-be",
+    "subtitle": "Írja vagy illessze be a Markdown-t, és exportálja gyönyörűen formázott PDF-fájlként.",
+    "paneMarkdown": "Árleszállítás",
+    "panePreview": "Előnézet",
+    "btnUpload": "Válassza ki",
+    "btnSyncScroll": "Sync Scroll",
+    "btnSettings": "Beállítások",
+    "btnExportPdf": "PDF exportálása",
+    "settingsTitle": "Markdown beállítások",
+    "settingsPreset": "Előre beállított",
+    "presetDefault": "Alapértelmezett (GFM-szerű)",
+    "presetCommonmark": "CommonMark (szigorú)",
+    "presetZero": "Minimális (nincs funkciók)",
+    "settingsOptions": "Lejelölési beállítások",
+    "optAllowHtml": "HTML-címkék engedélyezése",
+    "optBreaks": "Újsorok átalakítása <br>-ra",
+    "optLinkify": "URL-ek automatikus konvertálása linkekké",
+    "optTypographer": "tipográfus (okos idézetek stb.)"
+  },
+  "pdfBooklet": {
+    "name": "PDF füzet",
+    "subtitle": "Rendezze át az oldalakat a kétoldalas füzetnyomtatáshoz. Hajtogatás és tűzés füzet létrehozásához.",
+    "howItWorks": "Hogyan működik:",
+    "step1": "Töltsön fel egy PDF fájlt.",
+    "step2": "Az oldalak füzetek sorrendjében lesznek átrendezve.",
+    "step3": "Nyomtasson kétoldalasan, fordítsa meg a rövid élt, hajtsa össze és tűzze.",
+    "paperSize": "Papírméret",
+    "orientation": "Tájolás",
+    "portrait": "Portré",
+    "landscape": "Táj",
+    "pagesPerSheet": "Oldalak laponként",
+    "createBooklet": "Füzet létrehozása",
+    "processing": "Feldolgozás...",
+    "pageCount": "Az oldalak számát a rendszer 4-es többszörösére párosítja, ha szükséges."
+  },
+  "xpsToPdf": {
+    "name": "XPS-ből PDF-be",
+    "subtitle": "XPS/OXPS dokumentumok konvertálása PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "XPS, OXPS fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "mobiToPdf": {
+    "name": "MOBI-ból PDF-be",
+    "subtitle": "A MOBI e-könyvek konvertálása PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "MOBI fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "epubToPdf": {
+    "name": "EPUB-ból PDF-be",
+    "subtitle": "EPUB e-könyvek konvertálása PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "EPUB fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "fb2ToPdf": {
+    "name": "FB2-ből PDF-be",
+    "subtitle": "Konvertálja a FictionBook (FB2) e-könyveket PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "FB2 fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "cbzToPdf": {
+    "name": "CBZ PDF-be",
+    "subtitle": "A képregényarchívumok (CBZ/CBR) konvertálása PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "CBZ, CBR fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "wpdToPdf": {
+    "name": "WPD PDF-be",
+    "subtitle": "Konvertálja a WordPerfect dokumentumokat (WPD) PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "WPD fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "wpsToPdf": {
+    "name": "WPS-ből PDF-be",
+    "subtitle": "Konvertálja a WPS Office dokumentumokat PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "WPS fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "xmlToPdf": {
+    "name": "XML-ből PDF-be",
+    "subtitle": "XML dokumentumok konvertálása PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "XML fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "pagesToPdf": {
+    "name": "Oldalak PDF-be",
+    "subtitle": "Apple Pages dokumentumok konvertálása PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "Pages fájlokat",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "odgToPdf": {
+    "name": "ODG PDF-be",
+    "subtitle": "Alakítsa át az OpenDocument Graphics (ODG) fájlokat PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "ODG fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "odsToPdf": {
+    "name": "ODS PDF-be",
+    "subtitle": "Alakítsa át az OpenDocument Spreadsheet (ODS) fájlokat PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "ODS fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "odpToPdf": {
+    "name": "ODP PDF-be",
+    "subtitle": "Alakítsa át az OpenDocument Presentation (ODP) fájlokat PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "ODP fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "pubToPdf": {
+    "name": "PUB-ból PDF-be",
+    "subtitle": "Konvertálja a Microsoft Publisher (PUB) fájlokat PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "PUB fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "vsdToPdf": {
+    "name": "VSD-ből PDF-be",
+    "subtitle": "Konvertálja a Microsoft Visio (VSD, VSDX) fájlokat PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "VSD, VSDX fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "psdToPdf": {
+    "name": "PSD-ből PDF-be",
+    "subtitle": "Adobe Photoshop (PSD) fájlok konvertálása PDF formátumba. Több fájlt támogat.",
+    "acceptedFormats": "PSD fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "pdfToSvg": {
+    "name": "PDF SVG-be",
+    "subtitle": "Konvertálja a PDF-fájl minden oldalát méretezhető vektorgrafikává (SVG) a tökéletes minőség érdekében bármilyen méretben."
+  },
+  "extractTables": {
+    "name": "PDF-táblázatok kivonata",
+    "subtitle": "Táblázatok kibontása PDF-fájlokból, és exportálás CSV, JSON vagy Markdown formátumban."
+  },
+  "pdfToCsv": {
+    "name": "PDF-ből CSV-be",
+    "subtitle": "Kivonja a táblázatokat PDF-ből és konvertálja CSV formátumba."
+  },
+  "pdfToExcel": {
+    "name": "PDF-ből Excelbe",
+    "subtitle": "Kivonja a táblázatokat PDF-ből, és konvertálja Excel (XLSX) formátumba."
+  },
+  "pdfToText": {
+    "name": "PDF szöveggé",
+    "subtitle": "Szöveg kibontása PDF-fájlokból, és egyszerű szövegként (.txt) menthető. Több fájlt támogat.",
+    "noteLabel": "Jegyzet:",
+    "noteText": "Ez az eszköz CSAK digitálisan létrehozott PDF-ekkel működik. Szkennelt dokumentumok vagy képalapú PDF-fájlok esetén használja inkább az OCR PDF eszközünket.",
+    "convertButton": "Szöveg kibontása"
+  },
+  "digitalSignPdf": {
+    "name": "Digitális aláírás PDF",
+    "pageTitle": "Digitális aláírás PDF - Kriptográfiai aláírás hozzáadása | BentoPDF",
+    "subtitle": "Adjon hozzá kriptográfiai digitális aláírást PDF-fájljához X.509-tanúsítványok használatával. Támogatja a PKCS#12 (.pfx, .p12) és a PEM formátumokat. A privát kulcs soha nem hagyja el a böngészőt.",
+    "certificateSection": "Bizonyítvány",
+    "uploadCert": "Tanúsítvány feltöltése (.pfx, .p12, .pem)",
+    "certPassword": "Tanúsítvány jelszava",
+    "privateKeyPassword": "Privát kulcs jelszava",
+    "certPasswordPlaceholder": "Írja be a tanúsítvány jelszavát",
+    "certInfo": "Tanúsítvány információ",
+    "certSubject": "Téma",
+    "certIssuer": "Kibocsátó",
+    "certValidity": "Érvényes",
+    "signatureDetails": "Aláírás részletei (nem kötelező)",
+    "reason": "Ok",
+    "reasonPlaceholder": "például jóváhagyom ezt a dokumentumot",
+    "location": "Elhelyezkedés",
+    "locationPlaceholder": "például New York, USA",
+    "contactInfo": "Elérhetőségek",
+    "contactPlaceholder": "például email@example.com",
+    "visibleSignature": "Látható aláírás",
+    "visibleSignatureDescription": "Ha engedélyezve van, egy látható aláírási mező jelenik meg a PDF-fájlban. Feltölthet képet/logót vagy szöveget. Ha egyik sincs megadva, akkor automatikusan megjelenik az aláíró neve a tanúsítványban.",
+    "signatureImage": "Aláíró kép/logó (opcionális)",
+    "uploadSignatureImage": "Kép feltöltése (PNG, JPG, WebP)",
+    "signaturePreviewAlt": "Aláírás előnézete",
+    "remove": "Eltávolítás",
+    "page": "Oldal",
+    "firstPage": "Első oldal",
+    "lastPage": "Utolsó oldal",
+    "allPages": "Minden oldal",
+    "customPage": "Egyéni oldalszám",
+    "pageNumber": "oldal",
+    "xPosition": "X pozíció (balra)",
+    "yPosition": "Y pozíció (felső)",
+    "width": "Szélesség",
+    "height": "Magasság",
+    "addTextOverlay": "Szövegfedvény hozzáadása",
+    "text": "Szöveg",
+    "textPlaceholder": "pl. John Doe digitális aláírásával",
+    "textColor": "Szöveg színe",
+    "fontSize": "Betűméret",
+    "invalidImageTitle": "Érvénytelen kép",
+    "invalidImageMessage": "Kérjük, válasszon PNG, JPG vagy WebP képet.",
+    "invalidFileTitle": "Érvénytelen fájl",
+    "invalidFileMessage": "Kérjük, válasszon egy PDF-fájlt.",
+    "invalidCertificateTitle": "Érvénytelen tanúsítvány",
+    "invalidCertificateMessage": "Kérjük, válasszon egy .pfx, .p12 vagy .pem tanúsítványfájlt.",
+    "certificateLoaded": "Tanúsítvány betöltve",
+    "certificateUnlocked": "Tanúsítvány feloldva",
+    "failedParsePem": "Nem sikerült a PEM-fájl elemzése",
+    "enterPasswordToUnlock": "A feloldáshoz írja be a jelszót",
+    "invalidPasswordOrCertificate": "Érvénytelen jelszó vagy tanúsítvány",
+    "incorrectPassword": "Helytelen jelszó",
+    "failedParseCertificate": "Nem sikerült a tanúsítvány elemzése",
+    "missingDataTitle": "Hiányzó adatok",
+    "missingDataMessage": "Kérjük, töltsön fel egy PDF-fájlt és egy érvényes tanúsítványt is.",
+    "applyingSignature": "Digitális aláírás alkalmazása...",
+    "signingFailedTitle": "Az aláírás sikertelen",
+    "chainFetchFailed": "Nem sikerült lekérni a tanúsítványláncot. Ennek oka lehet hálózati problémák vagy a tanúsítványproxy elérhetetlensége. Kérjük, ellenőrizze internetkapcsolatát, és próbálja újra. Ha a probléma továbbra is fennáll, forduljon az ügyfélszolgálathoz.",
+    "failedToSignPdf": "Nem sikerült aláírni a PDF-et: {{message}}",
+    "defaultSignatureText": "Digitálisan aláírta: {{signer}}\n{{date}}",
+    "pageCount": "{{count}} oldal",
+    "howToStep1Title": "PDF feltöltése",
+    "howToStep1Text": "Válassza ki az aláírni kívánt PDF dokumentumot",
+    "howToStep2Title": "Tanúsítvány feltöltése",
+    "howToStep2Text": "Adja meg .pfx vagy .p12 tanúsítványfájlját és jelszavát",
+    "howToStep3Title": "Aláírás és letöltés",
+    "howToStep3Text": "Alkalmazza a digitális aláírást, és töltse le az aláírt PDF-fájlt",
+    "relatedEncryptDesc": "Védje jelszóval a PDF-fájlt",
+    "relatedDecryptDesc": "Távolítsa el a PDF jelszót",
+    "relatedFlattenDesc": "Tegye állandóvá a megjegyzéseket",
+    "relatedSanitizeDesc": "Rejtett adatok eltávolítása",
+    "relatedPermissionsDesc": "Állítsa be a PDF-engedélyeket",
+    "faqWhatIsQuestion": "Mi az a digitális aláírás?",
+    "faqWhatIsAnswer": "A digitális aláírás egy titkosítási mechanizmus, amely ellenőrzi a dokumentum hitelességét és integritását. A rajzolt aláírással ellentétben nyilvános kulcsú titkosítást (X.509 tanúsítványokat) használ az aláíró személyazonosságának bizonyítására.",
+    "faqFormatsQuestion": "Milyen tanúsítványformátumok támogatottak?",
+    "faqFormatsAnswer": "Támogatjuk a PKCS#12 formátumú tanúsítványokat (.pfx, .p12), amelyek az Ön tanúsítványát és privát kulcsát is tartalmazzák egyetlen titkosított fájlban. Ezeket általában a tanúsító hatóságok adják ki.",
+    "faqPrivateKeyQuestion": "Biztonságban van a privát kulcsom?",
+    "faqPrivateKeyAnswer": "Igen! Minden feldolgozás teljes egészében a böngészőjében történik. A tanúsítvány, a privát kulcs és a PDF-fájlok soha nem hagyják el az eszközt, és nem töltődnek fel semmilyen szerverre.",
+    "faqValidReadersQuestion": "Érvényes lesz az aláírás a PDF olvasókban?",
+    "faqValidReadersAnswer": "Igen, az eszköz szabványos PKCS#7 leválasztott aláírásokat hoz létre, amelyeket az összes főbb PDF-megtekintő felismer. A teljes érvényesítéshez használjon egy megbízható tanúsító hatóság tanúsítványát.",
+    "applySignature": "Alkalmazza a digitális aláírást",
+    "successMessage": "PDF aláírása sikeres! Az aláírás bármely PDF olvasóban ellenőrizhető.",
+    "internetRequiredTitle": "Internet kapcsolat szükséges",
+    "internetRequiredDescription": "Előfordulhat, hogy az aláírásnak le kell kérnie a tanúsítványlánc adatait a tanúsítvány kibocsátójának szerveréről az aláírás érvényesítéséhez."
+  },
+  "validateSignaturePdf": {
+    "name": "Érvényesítse a PDF aláírást",
+    "pageTitle": "PDF-aláírás érvényesítése – Digitális aláírások ellenőrzése | BentoPDF",
+    "subtitle": "Ellenőrizze a digitális aláírásokat a PDF-fájlokban. Ellenőrizze a tanúsítvány érvényességét, tekintse meg az aláíró adatait, és ellenőrizze a dokumentum sértetlenségét. Minden feldolgozás a böngészőjében történik."
+  },
+  "timestampPdf": {
+    "name": "Időbélyeg PDF",
+    "pageTitle": "Időbélyegző PDF Online ingyen - RFC 3161 dokumentum időbélyegző | BentoPDF",
+    "subtitle": "Adjon hozzá egy RFC 3161 dokumentum időbélyeget a PDF-fájlhoz egy megbízható időbélyeg-hatóság (TSA) szerver segítségével. Bizonyítja, hogy a dokumentum egy adott időpontban létezett. Nem szükséges tanúsítvány.",
+    "tsaSectionTitle": "Időbélyeg-szerver (TSA)",
+    "selectTsa": "Válasszon ki egy TSA-kiszolgálót",
+    "applyTimestamp": "Időbélyegző alkalmazása",
+    "successMessage": "A PDF időbélyegzője sikeresen megtörtént! Az időbélyeg bármely PDF olvasóban ellenőrizhető."
+  },
+  "emailToPdf": {
+    "name": "E-mail PDF-be",
+    "subtitle": "E-mail fájlok (EML, MSG) konvertálása PDF formátumba. Támogatja az Outlook exportálást és a szabványos e-mail formátumokat.",
+    "acceptedFormats": "EML, MSG fájlok",
+    "convertButton": "Konvertálás PDF-be"
+  },
+  "fontToOutline": {
+    "name": "Betűtípus körvonallá alakítása",
+    "subtitle": "Konvertálja az összes betűtípust vektoros körvonalakká a következetes megjelenítés érdekében az összes eszközön."
+  },
+  "deskewPdf": {
+    "name": "PDF kiegyenesítése",
+    "subtitle": "Automatikusan egyenesítse ki a megdöntött beszkennelt oldalakat az OpenCV használatával."
+  },
+  "pdfToWord": {
+    "name": "PDF-ből Word-be",
+    "subtitle": "A PDF-fájlok konvertálása szerkeszthető Word dokumentumokká."
+  },
+  "extractImages": {
+    "name": "Képek kibontása",
+    "subtitle": "Csomagolja ki az összes beágyazott képet a PDF-fájlokból."
+  },
+  "pdfToMarkdown": {
+    "name": "PDF a Markdownba",
+    "subtitle": "Konvertálja a PDF szöveget és táblázatokat Markdown formátumba."
+  },
+  "preparePdfForAi": {
+    "name": "PDF készítése AI-hoz",
+    "subtitle": "A PDF-tartalom kibontása LlamaIndex JSON-ként RAG/LLM-folyamatokhoz."
+  },
+  "pdfOcg": {
+    "name": "PDF OCG",
+    "subtitle": "Tekintse meg, váltson át, adjon hozzá és töröljön OCG-rétegeket a PDF-ben."
+  },
+  "pdfToPdfa": {
+    "name": "PDF-ből PDF/A-ba",
+    "subtitle": "A PDF konvertálása PDF/A formátumba a hosszú távú archiváláshoz."
+  },
+  "rasterizePdf": {
+    "name": "PDF raszterezése",
+    "subtitle": "PDF konvertálása kép alapú PDF-be. Egyenítse a rétegeket és távolítsa el a kiválasztható szöveget."
+  },
+  "pdfWorkflow": {
+    "name": "PDF munkafolyamat-készítő",
+    "subtitle": "Egyéni PDF-feldolgozási folyamatok létrehozása vizuális csomópont-szerkesztővel.",
+    "nodes": "Csomópontok",
+    "searchNodes": "Csomópontok keresése...",
+    "run": "Futtatás",
+    "clear": "Világos",
+    "save": "Mentés",
+    "load": "Betöltés",
+    "export": "Exportálás",
+    "import": "Importálás",
+    "ready": "Kész",
+    "settings": "Beállítások",
+    "processing": "Feldolgozás...",
+    "saveTemplate": "Sablon mentése",
+    "templateName": "Sablon neve",
+    "templatePlaceholder": "például Számla munkafolyamat",
+    "cancel": "Mégse",
+    "loadTemplate": "Sablon betöltése",
+    "noTemplates": "Még nincsenek mentett sablonok.",
+    "ok": "OK",
+    "workflowCompleted": "A munkafolyamat befejeződött",
+    "errorDuringExecution": "Hiba a végrehajtás során",
+    "addNodeError": "Adjon hozzá legalább egy csomópontot a munkafolyamat futtatásához.",
+    "needInputOutput": "A munkafolyamat futtatásához legalább egy bemeneti és egy kimeneti csomópontra van szükség.",
+    "enterName": "Adjon meg egy nevet.",
+    "templateExists": "Már létezik ilyen nevű sablon.",
+    "templateSaved": "A „{{name}}” sablon elmentve.",
+    "templateLoaded": "\"{{name}}\" sablon betöltve.",
+    "failedLoadTemplate": "Nem sikerült betölteni a sablont.",
+    "noSettings": "Nincsenek konfigurálható beállítások ehhez a csomóponthoz.",
+    "advancedSettings": "Speciális beállítások",
+    "specialNodes": {
+      "pdfInput": {
+        "name": "PDF bevitel",
+        "description": "Töltsön fel egy vagy több PDF fájlt"
+      },
+      "download": {
+        "name": "Letöltés",
+        "description": "Automatikus letöltés PDF vagy ZIP formátumban"
+      }
+    },
+    "errors": {
+      "noPdfsConnected": "Nincsenek PDF-ek csatlakoztatva a {{node}} csomóponthoz",
+      "noPdfInputs": "Nincsenek bemeneti PDF-ek",
+      "expectedPdfInput": "Várható PDF bevitel",
+      "failedToRenderPage": "Nem sikerült megjeleníteni a {{page}} oldalt",
+      "failedToGetCanvasContext": "Nem sikerült lekérni a vászonkontextust a {{page}} oldalhoz",
+      "failedToRenderPageToImage": "Nem sikerült a {{page}} oldalt képpé renderelni",
+      "noPagesProcessed": "Egyetlen oldal sem került feldolgozásra",
+      "cpdfNotConfigured": "A CoherentPDF nincs konfigurálva. Kérjük, állítsa be a Speciális beállításokban.",
+      "workerError": "Munkavállalói hiba: {{message}}",
+      "alternateMergeWorkerError": "Alternatív egyesítési dolgozó hiba: {{message}}",
+      "noPdfFilesUploaded": "Nincsenek feltöltött PDF-fájlok a PDF beviteli csomópontban",
+      "failedToLoadFile": "Nem sikerült betölteni a \"{{file}}\" fájlt – lehet, hogy a fájl sérült",
+      "noImagesUploaded": "Nincsenek feltöltött képek a képbeviteli csomópontban",
+      "noWordDocsUploaded": "Nincsenek feltöltött dokumentumok a Word beviteli csomópontban",
+      "noExcelUploaded": "Nincsenek feltöltött táblázatok az Excel beviteli csomópontjában",
+      "noPowerPointUploaded": "Nincsenek feltöltött prezentációk a PowerPoint beviteli csomópontban",
+      "noCbzUploaded": "Nincsenek feltöltött képregényarchívumok a CBZ bemeneti csomópontban",
+      "noEmailUploaded": "Nincsenek feltöltött e-mail-fájlok az E-mail beviteli csomópontban",
+      "noEpubUploaded": "Nincsenek EPUB-fájlok feltöltve az EPUB-bemeneti csomóponton",
+      "noFb2Uploaded": "Nincsenek FB2-fájlok feltöltve az FB2-bemeneti csomóponton",
+      "noJsonUploaded": "Nincsenek feltöltve JSON-fájlok a JSON-bemeneti csomópontban",
+      "noMarkdownUploaded": "Nincsenek feltöltött Markdown-fájlok a Markdown beviteli csomópontban",
+      "noMobiUploaded": "Nincsenek MOBI-fájlok feltöltve a MOBI-bemeneti csomópontban",
+      "noOdgUploaded": "Nincsenek ODG-fájlok feltöltve az ODG bemeneti csomópontban",
+      "noPagesUploaded": "Nincsenek feltöltött Pages-fájlok a Pages beviteli csomópontban",
+      "noPubUploaded": "Nincsenek PUB-fájlok feltöltve a PUB-bemeneti csomópontban",
+      "noSvgUploaded": "Nincsenek SVG-fájlok feltöltve az SVG bemeneti csomópontban",
+      "noTextUploaded": "Nincsenek feltöltött szöveges fájlok a szövegbeviteli csomópontban",
+      "noVsdUploaded": "Nincsenek Visio-fájlok feltöltve a VSD bemeneti csomóponton",
+      "noWpdUploaded": "Nincsenek WPD-fájlok feltöltve a WPD bemeneti csomópontban",
+      "noWpsUploaded": "Nincsenek WPS-fájlok feltöltve a WPS bemeneti csomópontban",
+      "noXmlUploaded": "Nincsenek XML-fájlok feltöltve az XML-bemeneti csomópontban",
+      "noXpsUploaded": "Nincsenek XPS-fájlok feltöltve az XPS bemeneti csomópontban",
+      "alternateMergeNeedsTwo": "Az alternatív egyesítéshez legalább két PDF-fájlt kell csatlakoztatni a bemenetéhez",
+      "cropMarginsExceed": "A vágási margók meghaladják az oldal méreteit. Csökkentse a termésértéket.",
+      "digitalSignNoCertificate": "Nincs tanúsítvány betöltve a digitális aláírás csomópontjába",
+      "encryptUserPasswordRequired": "A titkosításhoz felhasználói jelszó szükséges",
+      "extractImagesNoneFound": "Egyik csatlakoztatott PDF-ben sem található kép",
+      "invertColorsFailedReadImage": "Nem sikerült beolvasni a képadatokat",
+      "overlayRequiresPdf": "Átfedő csomópont átfedő PDF-bevitelt igényel.",
+      "pdfToCsvNoTables": "Nem található táblázat a PDF-ben",
+      "pdfToXlsxNoTables": "Nem található táblázat a következőben: {{file}}",
+      "posterizeFailedTileCanvas": "Nem sikerült lekérni a csempevászon kontextust",
+      "redactNoText": "Redact: Nincs megadva szerkeszthető szöveg",
+      "removeBlankPagesAllBlank": "Minden oldal üres",
+      "svgFailedToConvert": "Nem sikerült konvertálni az SVG-t",
+      "svgFailedToLoad": "Nem sikerült betölteni az SVG-t",
+      "timestampFailed": "Nem sikerült az időbélyegzés a TSA segítségével {{tsa}}: {{message}}",
+      "noOutputNodes": "Nem található kimeneti csomópont. Adjon hozzá egy letöltési csomópontot a munkafolyamat befejezéséhez.",
+      "circularDependency": "Körkörös függőség észlelve a munkafolyamatban. Kérjük, távolítson el minden hurkot a csomópontok között.",
+      "encryptOrdering": "The Encrypt node feeds into \"{{target}}\", which may fail on encrypted data. Helyezze a Titkosítást közvetlenül a kimeneti csomópont elé.",
+      "invalidWorkflowFile": "Érvénytelen munkafolyamat-fájl: hiányzó csomópontok vagy kapcsolattömb.",
+      "storageQuotaExceeded": "Nem sikerült menteni a munkafolyamatot: túllépte a tárhelykvótát. Próbálja meg törölni a régi sablonokat.",
+      "failedToImport": "Nem sikerült importálni a munkafolyamatot: {{message}}"
+    }
+  },
+  "wasmSettings": {
+    "title": "Speciális funkciók beállításai",
+    "description": "Konfigurálja a külső feldolgozó modulokat a speciális PDF-funkciók engedélyezéséhez. Ezek a modulok opcionálisak és külön licencelhetők.",
+    "status": {
+      "testing": "Tesztelés...",
+      "customOverride": "Egyéni felülbírálás",
+      "preConfigured": "Előre konfigurált",
+      "notConfigured": "Nincs konfigurálva"
+    },
+    "preconfiguredTitle": "Előre konfigurált és használatra kész.",
+    "preconfiguredDescription": "A fejlett feldolgozási modulok automatikusan betöltődnek a CDN-ről. Az alábbi URL-címeket felülbírálhatja, ha egyéni forrást kell használnia (pl. légrés vagy saját hosztolt telepítésekhez).",
+    "usingDefault": "Alapértelmezés szerint: {{url}}",
+    "pymupdfSubtitle": "Dokumentumfeldolgozó motor",
+    "pymupdfFeatures": "Lehetővé teszi: PDF-ből szöveggé, Markdown, SVG, DOCX, Excel • Képek/táblázatok kibontása • Formátumkonverzió",
+    "testButton": "Teszt",
+    "recommendedLabel": "Ajánlott:",
+    "copyTitle": "Másolás a vágólapra",
+    "ghostscriptSubtitle": "PDF/A konvertáló motor",
+    "ghostscriptFeatures": "Lehetővé teszi: PDF/A-1b, PDF/A-2b, PDF/A-3b konverzió • Font to Outline",
+    "cpdfSubtitle": "Könyvjelzők és metaadat motor",
+    "cpdfFeatures": "Lehetővé teszi: Felosztás könyvjelzők szerint • Könyvjelzők szerkesztése • PDF-metaadatok",
+    "saveConfiguration": "Konfiguráció mentése",
+    "savingConfiguration": "Konfiguráció mentése...",
+    "savedTitle": "Mentve",
+    "savedMessage": "A konfiguráció sikeresen mentve!",
+    "errorTitle": "Hiba",
+    "failedSave": "Nem sikerült menteni a konfigurációt: {{message}}",
+    "emptyUrlTitle": "Üres URL",
+    "emptyUrlMessage": "Adjon meg egy URL-t a teszteléshez.",
+    "testSuccessTitle": "Sikeres",
+    "connectionSuccess": "Sikerült a csatlakozás a következőhöz: {{package}}!",
+    "connectionFailedTitle": "Sikertelen csatlakozás",
+    "connectionFailedMessage": "Nem sikerült csatlakozni az URL-hez.",
+    "resetDefaults": "Alapértelmezett értékek visszaállítása",
+    "resetTitle": "Visszaállítás",
+    "resetWithDefaults": "Az egyéni felülbírálások törölve. Az előre beállított alapértékek aktívak.",
+    "resetNoDefaults": "Minden konfiguráció és gyorsítótárazott modul törlődött.",
+    "licenseTitle": "Licenc megjegyzés:",
+    "licenseDescription": "A külső modulok (PyMuPDF, Ghostscript, CoherentPDF) az AGPL-3.0 vagy hasonló copyleft licencek alá tartoznak. Ezen modulok konfigurálásával és használatával Ön elfogadja a vonatkozó licencfeltételeiket. A BentoPDF kompatibilis minden olyan Ghostscript WASM és PyMuPDF WASM implementációval, amely követi az elvárt felületet."
+  },
+  "pdfOverlay": {
+    "name": "PDF rávetítés",
+    "subtitle": "Oldalak átfedése vagy aláfestése egyik PDF-fájlból a másikba.",
+    "basePdfLabel": "Alap PDF",
+    "uploadBasePdf": "Az alap PDF feltöltése",
+    "overlayPdfLabel": "Rávetített / aláhelyezett PDF",
+    "uploadOverlayPdf": "Töltsön fel fedő/alátét PDF-fájlt",
+    "modeLabel": "Mód",
+    "overlayOption": "Fedvény (az oldalak tetején)",
+    "underlayOption": "Alátét (oldalak mögött)",
+    "pageRangeLabel": "Alkalmazás oldalakra (opcionális)",
+    "pageRangeHint": "Az utolsó oldalhoz használja a \"z\" jelet. Hagyja üresen, hogy minden oldalra vonatkozzon.",
+    "repeatLabel": "Fedő/aláfedő oldalak hurkolása, ha az alap hosszabb",
+    "processButton": "Alkalmazzon fedő-/alátréteget",
+    "howItWorksUploadTitle": "Tölts fel két PDF-t",
+    "howItWorksUploadDescription": "Töltse fel az alap-PDF-et és a lefedni vagy alátételni kívánt PDF-fájlt.",
+    "howItWorksModeTitle": "Válassza a Mód lehetőséget",
+    "howItWorksModeDescription": "Válasszon fedőréteget (felül) vagy alátétet (hátsó). Opcionálisan állítson be egy oldaltartományt, és ismételje meg.",
+    "howItWorksDownloadTitle": "Letöltés",
+    "howItWorksDownloadDescription": "Töltse le a PDF-fájlt az alkalmazott fedéssel vagy alátéttel.",
+    "faqDifferenceQuestion": "Mi a különbség a fedő és az alátét között?",
+    "faqDifferenceAnswer": "A fedvény az oldalakat az alap-PDF tetejére helyezi (mint egy vízjel). Az alátét az alap PDF mögé helyezi az oldalakat (például fejléces papír vagy háttér).",
+    "faqSinglePageQuestion": "Használhatok egyoldalas PDF-et fedvényként az összes oldalhoz?",
+    "faqSinglePageAnswer": "Igen! Engedélyezze a \"Hurok\" opciót, és az átfedő PDF-oldalak az összes alapoldalon megismétlődnek. Minden oldalra egyoldalas vízjel vonatkozik.",
+    "faqPrivacyQuestion": "A fájljaim privátak és biztonságosak?",
+    "faqPrivacyAnswer": "Teljesen! Minden feldolgozás a böngészőjében történik. A fájlok soha nem hagyják el az eszközt, így biztosítva a teljes adatvédelmet."
+  },
+  "unlockPdf": {
+    "name": "PDF feloldása",
+    "subtitle": "Távolítsa el a jelszót a PDF-ből, hogy az szabadon megnyíljon. A jelenlegi jelszó szükséges."
+  },
+  "protectPdf": {
+    "name": "PDF védelme",
+    "subtitle": "Védje jelszóval a PDF-eket erős AES titkosítással."
+  }
+}

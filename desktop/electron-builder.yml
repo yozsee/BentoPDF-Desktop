@@ -1,0 +1,51 @@
+appId: io.github.cherryyang05.bentopdfdesktop
+productName: BentoPDF Desktop
+copyright: Copyright © BentoPDF contributors and desktop wrapper contributors
+asar: true
+compression: maximum
+npmRebuild: false
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - package.json
+  - LICENSE
+  - upstream.lock.json
+  - fonts.lock.json
+  - offline-assets.lock.json
+extraResources:
+  - from: site
+    to: site
+    filter: ['**/*']
+  - from: ../LICENSE
+    to: licenses/BentoPDF-AGPL-3.0.txt
+  - from: ../README.upstream.md
+    to: licenses/README.upstream.md
+  - from: ../README.md
+    to: licenses/README.desktop.md
+  - from: upstream.lock.json
+    to: licenses/upstream.lock.json
+  - from: fonts.lock.json
+    to: licenses/fonts.lock.json
+artifactName: '${productName}-${version}-${os}-${arch}.${ext}'
+mac:
+  identity: '-'
+  icon: build/icon.icns
+  category: public.app-category.productivity
+  target:
+    - target: dmg
+      arch: [arm64, x64]
+    - target: zip
+      arch: [arm64, x64]
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch: [x64]
+nsis:
+  oneClick: false
+  perMachine: false
+  selectPerMachineByDefault: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true

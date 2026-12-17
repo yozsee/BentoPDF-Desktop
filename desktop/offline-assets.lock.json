@@ -1,0 +1,41 @@
+{
+  "upstreamCommit": "f1d685bcf607c904f0c6fb385e8048974a2bc8b0",
+  "bentopdfVersion": "2.8.12",
+  "engines": {
+    "pymupdf": {
+      "version": "0.11.16",
+      "file": "bentopdf-pymupdf-wasm-0.11.16.tgz",
+      "sha256": "cd093f8824761031cae51a5f4f7b47e34030e7a000e09030b7871a11a52e73a0"
+    },
+    "ghostscript": {
+      "version": "0.1.1",
+      "file": "bentopdf-gs-wasm-0.1.1.tgz",
+      "sha256": "b6f60fa98798d422f9eee421134c158bb8840fb705b6f3e1a29bf1f9dcd983f3"
+    },
+    "coherentpdf": "2.5.5"
+  },
+  "ocr": {
+    "tesseract": {
+      "version": "7.0.0",
+      "file": "tesseract.js-7.0.0.tgz",
+      "sha256": "9a93bf51c3387f945d10a24bf8b3a4bf2e45c7c7161b8242aafbaf9d3c4b606a"
+    },
+    "core": {
+      "version": "7.0.0",
+      "file": "tesseract.js-core-7.0.0.tgz",
+      "sha256": "ba584355515eaff877552022853c0e71f2cb70466e759d1d6940484929718ee0"
+    },
+    "trainedDataVersion": "4.0.0_best_int",
+    "languages": {
+      "eng": {"file": "tesseract.js-data-eng-1.0.0.tgz", "sha256": "c9bddf2e2f0a214ac7918f3f4a3caf45e09ce8674fe26662ae7787ac8927f7bb"},
+      "hun": {"file": "tesseract.js-data-hun-1.0.0.tgz", "sha256": "17ab8ab879b3b2ad40b43d570aa59a4091f7d002a38a92c735db439cd28c511f"}
+    }
+  },
+  "ocrFont": {
+    "family": "Noto Sans",
+    "license": "OFL-1.1",
+    "url": "https://raw.githubusercontent.com/googlefonts/noto-fonts/ffebf8c1ee449e544955a7e813c54f9b73848eac/hinted/ttf/NotoSans/NotoSans-Regular.ttf",
+    "sha256": "b85c38ecea8a7cfb39c24e395a4007474fa5a4fc864f6ee33309eb4948d232d5"
+  },
+  "loopbackPort": 47863
+}

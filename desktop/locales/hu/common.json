@@ -1,0 +1,395 @@
+{
+  "nav": {
+    "home": "Főoldal",
+    "about": "Rólunk",
+    "contact": "Kapcsolat",
+    "licensing": "Licencelés",
+    "allTools": "Minden eszköz",
+    "docs": "Dokumentumok",
+    "openMainMenu": "Főmenü megnyitása",
+    "language": "Nyelv",
+    "searchLanguage": "Nyelv keresése…",
+    "noLanguagesFound": "Nincs találat",
+    "breadcrumb": "Morzsa"
+  },
+  "donation": {
+    "message": "Szereted a BentoPDF-et? Segítsen nekünk, hogy ingyenes és nyílt forráskódú legyen!",
+    "button": "Adományoz"
+  },
+  "hero": {
+    "title": "A",
+    "pdfToolkit": "PDF eszközkészlet",
+    "builtForPrivacy": "az adatvédelemért",
+    "noSignups": "Nincs regisztráció",
+    "unlimitedUse": "Korlátlan használat",
+    "worksOffline": "Offline működik",
+    "startUsing": "Kezdje el most"
+  },
+  "usedBy": {
+    "title": "Cégek és szakemberek, akik használják"
+  },
+  "features": {
+    "title": "Miért válassza a",
+    "bentoPdf": "BentoPDF-et?",
+    "noSignup": {
+      "title": "Nincs regisztráció",
+      "description": "Azonnal kezdhet, fiók és e-mail nélkül."
+    },
+    "noUploads": {
+      "title": "Nincs feltöltés",
+      "description": "100%-ban ügyféloldali, a fájlok soha nem hagyják el az eszközt."
+    },
+    "foreverFree": {
+      "title": "Örökre ingyenes",
+      "description": "Minden eszköz, próbaidő és fizetőfal nélkül."
+    },
+    "noLimits": {
+      "title": "Korlátlan használat",
+      "description": "Használja annyiszor, amennyiszer szeretné, rejtett korlátok nélkül."
+    },
+    "batchProcessing": {
+      "title": "Kötegelt feldolgozás",
+      "description": "Korlátlan számú PDF feldolgozása egyszerre."
+    },
+    "lightningFast": {
+      "title": "Villámgyors",
+      "description": "PDF-ek feldolgozása azonnal, várakozás nélkül."
+    }
+  },
+  "tools": {
+    "title": "Kezdje el használni a",
+    "toolsLabel": "Eszközök",
+    "subtitle": "Kattintson egy eszközre a fájlfeltöltő megnyitásához",
+    "searchPlaceholder": "Eszköz keresése (pl. „felosztás”, „rendezés”…)",
+    "backToTools": "Vissza az eszközökhöz",
+    "firstLoadNotice": "Az első betöltés eltart egy pillanatig, miközben letöltjük a konverziós motort. Ezt követően minden terhelés azonnali lesz."
+  },
+  "upload": {
+    "clickToSelect": "Kattintson egy fájl kiválasztásához",
+    "orDragAndDrop": "vagy húzza át ide",
+    "pdfOrImages": "PDF vagy képek",
+    "filesNeverLeave": "A fájlok soha nem hagyják el az eszközt.",
+    "addMore": "További fájlok hozzáadása",
+    "clearAll": "Összes törlése",
+    "clearFiles": "Fájlok törlése",
+    "hints": {
+      "singlePdf": "Egyetlen PDF fájl",
+      "pdfFile": "PDF fájl",
+      "multiplePdfs2": "Több PDF fájl (legalább 2)",
+      "bmpImages": "BMP képek",
+      "oneOrMorePdfs": "Egy vagy több PDF fájl",
+      "pdfDocuments": "PDF dokumentumok",
+      "oneOrMoreCsv": "Egy vagy több CSV-fájl",
+      "multiplePdfsSupported": "Több PDF fájl támogatott",
+      "singleOrMultiplePdfs": "Egy vagy több PDF fájl támogatott",
+      "singlePdfFile": "Egyetlen PDF fájl",
+      "pdfWithForms": "PDF fájl űrlapmezőkkel",
+      "heicImages": "HEIC/HEIF képek",
+      "jpgImages": "JPG, JPEG, JP2, JPX képek",
+      "pdfsOrImages": "PDF vagy képek",
+      "oneOrMoreOdt": "Egy vagy több ODT fájl",
+      "singlePdfOnly": "Csak egyetlen PDF fájl",
+      "pdfFiles": "PDF fájlok",
+      "multiplePdfs": "Több PDF fájl",
+      "pngImages": "PNG képek",
+      "pdfFilesOneOrMore": "PDF fájlok (egy vagy több)",
+      "oneOrMoreRtf": "Egy vagy több RTF fájl",
+      "svgGraphics": "SVG grafika",
+      "tiffImages": "TIFF képek",
+      "webpImages": "WebP képek"
+    }
+  },
+  "howItWorks": {
+    "title": "Hogyan működik",
+    "step1Title": "Fájl feltöltése",
+    "step1": "A kezdéshez kattintson vagy húzza át a fájlt",
+    "step2Title": "Feldolgozás",
+    "step2": "Kattintson a Feldolgozás gombra az indításhoz",
+    "step3Title": "Letöltés",
+    "step3": "Mentse el a feldolgozott fájlt azonnal"
+  },
+  "relatedTools": {
+    "title": "Kapcsolódó PDF-eszközök"
+  },
+  "loader": {
+    "processing": "Feldolgozás..."
+  },
+  "alert": {
+    "title": "Figyelmeztetés",
+    "ok": "OK"
+  },
+  "preview": {
+    "title": "Dokumentum előnézete",
+    "downloadAsPdf": "Letöltés PDF formátumban",
+    "close": "Bezárás"
+  },
+  "settings": {
+    "title": "Beállítások",
+    "shortcuts": "Parancsikonok",
+    "preferences": "Preferenciák",
+    "displayPreferences": "Megjelenítési beállítások",
+    "searchShortcuts": "Parancsikonok keresése...",
+    "shortcutsInfo": "Nyomja meg és tartsa lenyomva a gombokat a parancsikon beállításához. A változtatások automatikusan mentésre kerülnek.",
+    "shortcutsWarning": "⚠️ Kerülje a gyakori böngészőparancsokat (Cmd/Ctrl+W, Cmd/Ctrl+T, Cmd/Ctrl+N stb.), mert előfordulhat, hogy nem működnek megbízhatóan.",
+    "import": "Importálás",
+    "export": "Exportálás",
+    "resetToDefaults": "Alapértelmezett értékek visszaállítása",
+    "fullWidthMode": "Teljes szélességű mód",
+    "fullWidthDescription": "Használja a teljes képernyő szélességet minden eszköznél a középre helyezett tároló helyett",
+    "compactMode": "Kompakt mód",
+    "compactModeDescription": "Az eszközök megjelenítése kompakt listaként a kártyák helyett",
+    "advancedSettings": "Speciális beállítások",
+    "advancedSettingsDescription": "Konfigurálja a külső feldolgozó modulokat (PyMuPDF, Ghostscript, CoherentPDF)",
+    "settingsAutoSaved": "A beállítások automatikusan mentésre kerülnek",
+    "clickToSet": "Kattintson a beállításhoz",
+    "pressKeys": "Nyomja meg a gombokat...",
+    "warnings": {
+      "alreadyInUse": "Parancsikon már használatban van",
+      "assignedTo": "már hozzá van rendelve:",
+      "chooseDifferent": "Kérjük, válasszon másik parancsikont.",
+      "reserved": "Fenntartott parancsikon figyelmeztetés",
+      "commonlyUsed": "általában használják:",
+      "unreliable": "Előfordulhat, hogy ez a parancsikon nem működik megbízhatóan, vagy ütközhet a böngésző/rendszer viselkedésével.",
+      "useAnyway": "Mindenképpen használni akarod?",
+      "resetTitle": "Parancsikonok alaphelyzetbe állítása",
+      "resetMessage": "Biztosan visszaállítja az összes parancsikont az alapértelmezettre?<br><br>Ez a művelet nem vonható vissza.",
+      "importSuccessTitle": "Sikeres importálás",
+      "importSuccessMessage": "Parancsikonok sikeresen importálva!",
+      "importFailTitle": "Az importálás sikertelen",
+      "importFailMessage": "Nem sikerült importálni a parancsikonokat. Érvénytelen fájlformátum."
+    }
+  },
+  "warning": {
+    "title": "Figyelmeztetés",
+    "cancel": "Mégse",
+    "proceed": "Folytatás"
+  },
+  "compliance": {
+    "title": "Adatai soha nem hagyják el az eszközt",
+    "weKeep": "megtartjuk",
+    "yourInfoSafe": "adatai biztonságban vannak",
+    "byFollowingStandards": "globális biztonsági szabványok követésével.",
+    "processingLocal": "Az összes feldolgozás helyben, az eszközén történik.",
+    "gdpr": {
+      "title": "GDPR megfelelés",
+      "description": "Védi az egyének személyes adatait és magánéletét az Európai Unión belül."
+    },
+    "ccpa": {
+      "title": "CCPA megfelelés",
+      "description": "Jogot ad a kaliforniai lakosoknak személyes adataik gyűjtésére, felhasználására és megosztására vonatkozóan."
+    },
+    "hipaa": {
+      "title": "HIPAA megfelelőség",
+      "description": "Biztonsági intézkedéseket határoz meg az érzékeny egészségügyi információk kezelésére az Egyesült Államok egészségügyi rendszerében."
+    }
+  },
+  "faq": {
+    "title": "Gyakran Kérdezett",
+    "questions": "Kérdések",
+    "sectionTitle": "Gyakran feltett kérdések",
+    "isFree": {
+      "question": "A BentoPDF valóban ingyenes?",
+      "answer": "Igen, abszolút. A BentoPDF-en található összes eszköz 100%-ban ingyenesen használható, fájlkorlátozások, regisztrációk és vízjelek nélkül. Hisszük, hogy mindenki megérdemli, hogy fizetőfal nélkül is hozzáférjenek az egyszerű, hatékony PDF-eszközökhöz."
+    },
+    "areFilesSecure": {
+      "question": "Biztonságban vannak a fájljaim? Hol dolgozzák fel?",
+      "answer": "Fájljai a lehető legnagyobb biztonságban vannak, mert soha nem hagyják el a számítógépet. Minden feldolgozás közvetlenül a webböngészőben történik (kliens oldalon). Soha nem töltjük fel fájljait egy szerverre, így Ön teljes körű adatvédelmet és felügyeletet biztosít dokumentumai felett."
+    },
+    "platforms": {
+      "question": "Működik Mac, Windows és Mobile rendszeren?",
+      "answer": "Igen! Mivel a BentoPDF teljes egészében az Ön böngészőjében fut, minden modern webböngészővel rendelkező operációs rendszeren működik, beleértve a Windowst, a macOS-t, a Linuxot, az iOS-t és az Androidot is."
+    },
+    "gdprCompliant": {
+      "question": "A BentoPDF GDPR-kompatibilis?",
+      "answer": "Igen. A BentoPDF teljes mértékben a GDPR-kompatibilis. Mivel minden fájlfeldolgozás helyileg, az Ön böngészőjében történik, és soha nem gyűjtjük vagy továbbítjuk a fájlokat egyetlen szerverre sem, nem férünk hozzá az Ön adataihoz. Ez biztosítja, hogy mindig kézben tartsa dokumentumait."
+    },
+    "dataStorage": {
+      "question": "Tárolja vagy követi a fájljaimat?",
+      "answer": "Nem. Soha nem tároljuk, nyomon követjük vagy naplózzuk a fájljait. Minden, amit a BentoPDF-en csinál, a böngésző memóriájában történik, és az oldal bezárása után eltűnik. Nincsenek feltöltések, nincsenek előzménynaplók, és nincsenek érintett szerverek."
+    },
+    "different": {
+      "question": "Miben különbözik a BentoPDF a többi PDF-eszköztől?",
+      "answer": "A legtöbb PDF-eszköz feltölti a fájlokat egy szerverre feldolgozás céljából. A BentoPDF soha nem csinál ilyet. Biztonságos, modern webtechnológiát használunk a fájlok közvetlenül a böngészőben történő feldolgozásához. Ez gyorsabb teljesítményt, erősebb magánéletet és teljes nyugalmat jelent."
+    },
+    "browserBased": {
+      "question": "Hogyan tart biztonságban a böngészőalapú feldolgozás?",
+      "answer": "Azáltal, hogy teljes egészében a böngészőben fut, a BentoPDF biztosítja, hogy a fájlok soha ne hagyják el az eszközt. Ez kiküszöböli a szerver feltörésének, az adatszivárgásoknak vagy az illetéktelen hozzáférésnek a kockázatát. A fájljai mindig a tiéd maradnak."
+    },
+    "analytics": {
+      "question": "Használ cookie-kat vagy elemzéseket a követésemre?",
+      "answer": "Nem. A BentoPDF egyáltalán nem követi Önt. Nem használunk cookie-kat, elemzéseket vagy nyomkövető szkripteket, még a bentopdf.com élő webhelyen sem. Soha nem tudjuk, ki vagy, és mit csinálsz az eszközökkel."
+    }
+  },
+  "testimonials": {
+    "title": "Mi a mi",
+    "users": "Felhasználók",
+    "say": "Mondd"
+  },
+  "support": {
+    "title": "Tetszik a munkám?",
+    "description": "A BentoPDF egy szenvedélyes projekt, amelynek célja, hogy mindenki számára ingyenes, privát és hatékony PDF-eszközkészletet biztosítson. Ha hasznosnak találja, fontolja meg fejlesztésének támogatását. Minden kávé segít!",
+    "buyMeCoffee": "Vegyél nekem egy kávét"
+  },
+  "footer": {
+    "copyright": "© 2026 BentoPDF. Minden jog fenntartva.",
+    "version": "Változat",
+    "company": "Vállalat",
+    "aboutUs": "Rólunk",
+    "faqLink": "GYIK",
+    "contactUs": "Lépjen kapcsolatba velünk",
+    "tools": "Eszközök",
+    "pdfConverter": "PDF konverter",
+    "pdfSecurity": "PDF Biztonság",
+    "mergeSplit": "PDF egyesítése és felosztása",
+    "legal": "Jogi",
+    "termsAndConditions": "Általános Szerződési Feltételek",
+    "privacyPolicy": "Adatvédelmi szabályzat",
+    "followUs": "Kövess minket",
+    "privacyShort": "Magánélet",
+    "termsShort": "Feltételek"
+  },
+  "merge": {
+    "title": "PDF-ek egyesítése",
+    "description": "Kombináljon egész fájlokat, vagy válasszon ki konkrét oldalakat egy új dokumentumba való egyesítéshez.",
+    "fileMode": "Fájl mód",
+    "pageMode": "Oldal mód",
+    "howItWorks": "Hogyan működik:",
+    "fileModeInstructions": [
+      "Kattintson és húzza az ikont a fájlok sorrendjének módosításához.",
+      "Az egyes fájlok „Oldalak” mezőjében megadhat tartományokat (pl. „1-3, 5”), hogy csak ezeket az oldalakat egyesítse.",
+      "Hagyja üresen az „Oldalak” mezőt, hogy a fájl összes oldalát belefoglalja."
+    ],
+    "pageModeInstructions": [
+      "A feltöltött PDF-fájlok összes oldala alább látható.",
+      "Egyszerűen húzza át az egyes oldalak bélyegképét, hogy pontosan a kívánt sorrendet hozza létre az új fájlhoz."
+    ],
+    "mergePdfs": "PDF-ek egyesítése"
+  },
+  "common": {
+    "page": "Oldal",
+    "pages": "Oldalak",
+    "of": "a",
+    "download": "Letöltés",
+    "cancel": "Mégse",
+    "save": "Mentés",
+    "delete": "Törlés",
+    "edit": "Szerkesztés",
+    "add": "Hozzáadás",
+    "remove": "Eltávolítás",
+    "loading": "Betöltés...",
+    "loadingPageCount": "Oldalak betöltése...",
+    "error": "Hiba",
+    "success": "Sikeres",
+    "file": "Fájl",
+    "files": "Fájlok",
+    "close": "Bezárás",
+    "convert": "Megtérít",
+    "unknownError": "Ismeretlen hiba"
+  },
+  "about": {
+    "hero": {
+      "title": "PDF eszközöknek kell lenniük",
+      "subtitle": "gyors, privát és ingyenes.",
+      "noCompromises": "Nincs kompromisszum."
+    },
+    "mission": {
+      "title": "A miénk",
+      "titleDim": "Misszió",
+      "description": "A legátfogóbb PDF-eszköztár biztosítása, amely tiszteletben tartja az Ön személyes adatait, és soha nem kér fizetést. Meggyőződésünk, hogy az alapvető dokumentumeszközöknek mindenki számára, mindenhol, akadályok nélkül hozzáférhetőnek kell lenniük."
+    },
+    "philosophy": {
+      "label": "Alapfilozófiánk",
+      "title": "Első az adatvédelem. Mindig.",
+      "description": "Minden BentoPDF eszköz helyileg fut a böngészőben. A fájlokat soha nem töltik fel, senki más nem látja a dokumentumait, és semmi sem követi nyomon, amit csinál."
+    },
+    "whyBentopdf": {
+      "title": "Miért",
+      "speed": {
+        "title": "Speed ​​számára készült",
+        "description": "Nincs fel- és letöltési lépés. A fájlok feldolgozása közvetlenül a böngészőben történik a WebAssembly segítségével, így soha nem kell a szerveren várakoznia."
+      },
+      "free": {
+        "title": "Ingyenesen használható",
+        "description": "Minden eszköz ingyenes, próbaverziók, előfizetések és vízjelek nélkül. A fejlesztést kereskedelmi engedélyek finanszírozzák."
+      },
+      "noAccount": {
+        "title": "Nincs fiók szükséges",
+        "description": "Nyissa meg bármelyik szerszámot, és azonnal kezdje el. Nincs e-mail, nincs jelszó, nincsenek személyes adatok."
+      },
+      "openSource": {
+        "title": "Nyílt forráskód",
+        "description": "A kód nyilvános a GitHubon az AGPL-3.0 alatt, így pontosan ellenőrizheti, hogyan kezelik a fájlokat. Olyan nyílt forráskódú projektekre épül, mint a PDF.js, pdf-lib, qpdf és LibreOffice."
+      }
+    },
+    "cta": {
+      "title": "Készen áll az indulásra?",
+      "description": "Csatlakozzon több ezer felhasználóhoz, akik a BentoPDF-ben bíznak napi dokumentumszükségleteikben. Tapasztalja meg, milyen különbséget jelenthet a magánélet és a teljesítmény.",
+      "button": "Fedezze fel az összes eszközt"
+    }
+  },
+  "contact": {
+    "title": "Vegye fel a kapcsolatot",
+    "subtitle": "Szeretnénk hallani önről. Ha kérdése, visszajelzése vagy funkcióra vonatkozó kérése van, ne habozzon kapcsolatba lépni.",
+    "email": "Közvetlenül e-mailben érhet el minket:"
+  },
+  "licensing": {
+    "title": "Engedélyezés ehhez",
+    "subtitle": "Válassza ki az igényeinek megfelelő licencet."
+  },
+  "multiTool": {
+    "uploadPdfs": "PDF-ek feltöltése",
+    "upload": "Feltöltés",
+    "addBlankPage": "Üres oldal hozzáadása",
+    "edit": "Szerkesztés:",
+    "undo": "Visszavonás",
+    "redo": "Újra",
+    "reset": "Visszaállítás",
+    "selection": "Kiválasztás:",
+    "selectAll": "Összes kiválasztása",
+    "deselectAll": "Kijelölés törlése",
+    "rotate": "Forog:",
+    "rotateLeft": "Bal",
+    "rotateRight": "Jobb",
+    "transform": "Átalakítás:",
+    "duplicate": "Másolat",
+    "split": "Hasított",
+    "clear": "Világos:",
+    "delete": "Törlés",
+    "download": "Letöltés:",
+    "downloadSelected": "Letöltés Kijelölve",
+    "exportPdf": "PDF exportálása",
+    "uploadPdfFiles": "Válassza ki a PDF- vagy képfájlokat",
+    "dragAndDrop": "Húzza ide a PDF- vagy képfájlokat, vagy kattintson a kiválasztáshoz",
+    "selectFiles": "Válassza a Fájlok lehetőséget",
+    "dropToAdd": "Dobja el a PDF- vagy képfájlokat a hozzáadáshoz",
+    "convertingImages": "Képek konvertálása PDF-be...",
+    "failedToConvertImages": "Nem sikerült a képeket PDF-be konvertálni.",
+    "renderingPages": "Oldalak megjelenítése...",
+    "actions": {
+      "duplicatePage": "Másolja ezt az oldalt",
+      "deletePage": "Törölje ezt az oldalt",
+      "insertPdf": "PDF beszúrása az oldal mögé",
+      "toggleSplit": "Felosztás átváltása az oldal után"
+    },
+    "pleaseWait": "Kérem, várjon",
+    "pagesRendering": "Az oldalak megjelenítése még folyamatban van. Kérem, várjon...",
+    "noPagesSelected": "Nincsenek kiválasztott oldalak",
+    "selectOnePage": "Kérjük, válasszon legalább egy oldalt a letöltéshez.",
+    "noPages": "Nincsenek oldalak",
+    "noPagesToExport": "Nincsenek exportálható oldalak.",
+    "renderingTitle": "Oldal előnézeteinek megjelenítése",
+    "errorRendering": "Nem sikerült megjeleníteni az oldal miniatűröket",
+    "error": "Hiba",
+    "failedToLoad": "Nem sikerült betölteni"
+  },
+  "simpleMode": {
+    "title": "PDF-eszközök",
+    "subtitle": "A kezdéshez válasszon egy eszközt"
+  },
+  "disabledTool": {
+    "title": "Az eszköz nem elérhető",
+    "heading": "Ez az eszköz le van tiltva",
+    "message": "Ez az eszköz nem érhető el az Ön telepítésében. További információért forduljon a rendszergazdához.",
+    "backHome": "Vissza a Kezdőlapra"
+  }
+}

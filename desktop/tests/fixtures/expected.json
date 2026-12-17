@@ -1,0 +1,22 @@
+{
+  "english_ocr": [
+    "BENTO DESKTOP OCR",
+    "Invoice number 7429",
+    "Total amount 1234.56",
+    "Searchable text should survive export"
+  ],
+  "chinese_ocr": [
+    "中文文档识别测试",
+    "合同编号：二零二六",
+    "金额合计：一千元",
+    "保留文字和页面内容"
+  ],
+  "redact_remove": "CONFIDENTIAL-REMOVE-7429",
+  "redact_keep": "PUBLIC-KEEP-5318",
+  "hungarian_ocr": [
+    "MAGYAR OCR ELLENŐRZÉS",
+    "Számla száma: 7429",
+    "Végösszeg: 12 345,67 Ft",
+    "Árvíztűrő tükörfúrógép"
+  ]
+}
