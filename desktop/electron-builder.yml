@@ -9,15 +9,13 @@ directories:
   buildResources: build
 files:
   - dist/**/*
+  - site/**/*
   - package.json
   - LICENSE
   - upstream.lock.json
   - fonts.lock.json
   - offline-assets.lock.json
 extraResources:
-  - from: site
-    to: site
-    filter: ['**/*']
   - from: ../LICENSE
     to: licenses/BentoPDF-AGPL-3.0.txt
   - from: ../README.md

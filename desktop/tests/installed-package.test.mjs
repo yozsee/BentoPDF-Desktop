@@ -65,13 +65,7 @@ test('the real installer installs, runs the stock PDF tool, and is removed clean
   try {
     installed = await installPackage(installer, temporary, report);
     assert.ok([manifest.version, `${manifest.version}.0`].includes(String(report.installedVersion)), 'Installed version must match the tested release');
-    const receipt = JSON.parse(await readFile(join(installed.resources, 'site/desktop-upstream.json'), 'utf8'));
-    assert.equal(receipt.version, manifest.upstream.version);
-    assert.equal(receipt.sha256, manifest.upstream.sha256);
     assert.ok(await exists(join(installed.resources, 'licenses/BentoPDF-AGPL-3.0.txt')));
-    assert.ok(await exists(join(installed.resources, 'site/desktop-engines/cpdf/coherentpdf.browser.min.js')));
-    report.upstream = receipt;
-    report.checks.installedResources = true;
     const profile = join(temporary, 'profile');
     application = await launchInstalled(installed.executable, profile);
     const { browser, context, page } = application;
@@ -86,6 +80,12 @@ test('the real installer installs, runs the stock PDF tool, and is removed clean
       catch { return false; }
     });
     const origin = new URL(page.url()).origin;
+    const receiptResponse = await page.request.get(origin + '/desktop-upstream.json');
+    assert.equal(receiptResponse.status(), 200);
+    const receipt = await receiptResponse.json();
+    assert.equal(receipt.version, manifest.upstream.version);
+    assert.equal(receipt.sha256, manifest.upstream.sha256);
+    report.upstream = receipt;
     const state = await page.evaluate(() => ({ title: document.title, secure: isSecureContext, isolated: crossOriginIsolated, node: typeof globalThis.require, process: typeof globalThis.process }));
     assert.match(state.title, /BentoPDF/);
     assert.equal(state.secure, true);
@@ -99,6 +99,7 @@ test('the real installer installs, runs the stock PDF tool, and is removed clean
       return ['http:', 'https:'].includes(url.protocol) && url.hostname !== '127.0.0.1' ? route.abort() : route.continue();
     });
     assert.equal((await page.request.get(origin + '/desktop-engines/cpdf/coherentpdf.browser.min.js')).status(), 200);
+    report.checks.installedResources = true;
     await page.goto(`${origin}/hu/merge-pdf`);
     await page.waitForFunction(() => document.documentElement.lang === 'hu' && document.querySelector('h1')?.innerText.includes('PDF egyesítése'));
     await page.locator('#file-input').setInputFiles([

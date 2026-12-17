@@ -23,7 +23,7 @@ if (profile) { mkdirSync(resolve(profile), { recursive: true }); app.setPath('us
 mkdirSync(app.getPath('userData'), { recursive: true });
 let origin = '';
 let server: Server | undefined;
-const site = app.isPackaged ? join(process.resourcesPath, 'site') : join(__dirname, '../site');
+const site = join(__dirname, '../site');
 
 function internal(value: string) { return isInternalUrl(value, origin); }
 function openExternal(value: string) {
